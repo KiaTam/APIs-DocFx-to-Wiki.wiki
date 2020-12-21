@@ -19,7 +19,7 @@ This is **basic** interface of all animal.
 
 ### Properties
 
-| [Improve this Doc](https://github.com/KiaTam/APIs-DocFx-to-Wiki/new/713e7915001023e558d8749e11363ca708a9b01d/apiSpec/new?filename=CatLibrary_IAnimal_Item_System_Int32_.md&value=---%0Auid%3A%20CatLibrary.IAnimal.Item(System.Int32)%0Asummary%3A%20'*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax'%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A) [View Source](https://github.com/KiaTam/APIs-DocFx-to-Wiki/blob/713e7915001023e558d8749e11363ca708a9b01d/src/SampleClass1/CatLibrary/Class1.cs/#L29)
+| [Improve this Doc](https://github.com/KiaTam/APIs-DocFx-to-Wiki/new/cbaf62176ea918a328f2f0a84883be8aed4cf301/apiSpec/new?filename=CatLibrary_IAnimal_Item_System_Int32_.md&value=---%0Auid%3A%20CatLibrary.IAnimal.Item(System.Int32)%0Asummary%3A%20'*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax'%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A) [View Source](https://github.com/KiaTam/APIs-DocFx-to-Wiki/blob/cbaf62176ea918a328f2f0a84883be8aed4cf301/src/SampleClass1/CatLibrary/Class1.cs/#L29)
 
 #### Item\[Int32\]
 
@@ -31,29 +31,23 @@ Return specific number animal's name.
 
 ##### Parameters
 
-Type
-
-Name
-
-Description
-
-[Int32](https://docs.microsoft.com/dotnet/api/system.int32)
-
-index
-
+| Type | Name | Description |
+| --- | --- | --- |
+| [Int32](https://docs.microsoft.com/dotnet/api/system.int32) | index | 
 Animal number.
+
+ |
 
 ##### Property Value
 
-Type
-
-Description
-
-[String](https://docs.microsoft.com/dotnet/api/system.string)
-
+| Type | Description |
+| --- | --- |
+| [String](https://docs.microsoft.com/dotnet/api/system.string) | 
 Animal name.
 
-| [Improve this Doc](https://github.com/KiaTam/APIs-DocFx-to-Wiki/new/713e7915001023e558d8749e11363ca708a9b01d/apiSpec/new?filename=CatLibrary_IAnimal_Name.md&value=---%0Auid%3A%20CatLibrary.IAnimal.Name%0Asummary%3A%20'*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax'%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A) [View Source](https://github.com/KiaTam/APIs-DocFx-to-Wiki/blob/713e7915001023e558d8749e11363ca708a9b01d/src/SampleClass1/CatLibrary/Class1.cs/#L22)
+ |
+
+| [Improve this Doc](https://github.com/KiaTam/APIs-DocFx-to-Wiki/new/cbaf62176ea918a328f2f0a84883be8aed4cf301/apiSpec/new?filename=CatLibrary_IAnimal_Name.md&value=---%0Auid%3A%20CatLibrary.IAnimal.Name%0Asummary%3A%20'*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax'%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A) [View Source](https://github.com/KiaTam/APIs-DocFx-to-Wiki/blob/cbaf62176ea918a328f2f0a84883be8aed4cf301/src/SampleClass1/CatLibrary/Class1.cs/#L22)
 
 #### Name
 
@@ -65,15 +59,13 @@ Name of Animal.
 
 ##### Property Value
 
-Type
-
-Description
-
-[String](https://docs.microsoft.com/dotnet/api/system.string)
+| Type | Description |
+| --- | --- |
+| [String](https://docs.microsoft.com/dotnet/api/system.string) |  |
 
 ### Methods
 
-| [Improve this Doc](https://github.com/KiaTam/APIs-DocFx-to-Wiki/new/713e7915001023e558d8749e11363ca708a9b01d/apiSpec/new?filename=CatLibrary_IAnimal_Eat.md&value=---%0Auid%3A%20CatLibrary.IAnimal.Eat%0Asummary%3A%20'*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax'%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A) [View Source](https://github.com/KiaTam/APIs-DocFx-to-Wiki/blob/713e7915001023e558d8749e11363ca708a9b01d/src/SampleClass1/CatLibrary/Class1.cs/#L34)
+| [Improve this Doc](https://github.com/KiaTam/APIs-DocFx-to-Wiki/new/cbaf62176ea918a328f2f0a84883be8aed4cf301/apiSpec/new?filename=CatLibrary_IAnimal_Eat.md&value=---%0Auid%3A%20CatLibrary.IAnimal.Eat%0Asummary%3A%20'*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax'%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A) [View Source](https://github.com/KiaTam/APIs-DocFx-to-Wiki/blob/cbaf62176ea918a328f2f0a84883be8aed4cf301/src/SampleClass1/CatLibrary/Class1.cs/#L34)
 
 #### Eat()
 
@@ -83,7 +75,7 @@ Animal's eat method.
 
     void Eat()
 
-| [Improve this Doc](https://github.com/KiaTam/APIs-DocFx-to-Wiki/new/713e7915001023e558d8749e11363ca708a9b01d/apiSpec/new?filename=CatLibrary_IAnimal_Eat_System_String_.md&value=---%0Auid%3A%20CatLibrary.IAnimal.Eat(System.String)%0Asummary%3A%20'*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax'%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A) [View Source](https://github.com/KiaTam/APIs-DocFx-to-Wiki/blob/713e7915001023e558d8749e11363ca708a9b01d/src/SampleClass1/CatLibrary/Class1.cs/#L48)
+| [Improve this Doc](https://github.com/KiaTam/APIs-DocFx-to-Wiki/new/cbaf62176ea918a328f2f0a84883be8aed4cf301/apiSpec/new?filename=CatLibrary_IAnimal_Eat_System_String_.md&value=---%0Auid%3A%20CatLibrary.IAnimal.Eat(System.String)%0Asummary%3A%20'*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax'%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A) [View Source](https://github.com/KiaTam/APIs-DocFx-to-Wiki/blob/cbaf62176ea918a328f2f0a84883be8aed4cf301/src/SampleClass1/CatLibrary/Class1.cs/#L48)
 
 #### Eat(String)
 
@@ -95,19 +87,14 @@ Feed the animal with some food
 
 ##### Parameters
 
-Type
-
-Name
-
-Description
-
-[String](https://docs.microsoft.com/dotnet/api/system.string)
-
-food
-
+| Type | Name | Description |
+| --- | --- | --- |
+| [String](https://docs.microsoft.com/dotnet/api/system.string) | food | 
 Food to eat
 
-| [Improve this Doc](https://github.com/KiaTam/APIs-DocFx-to-Wiki/new/713e7915001023e558d8749e11363ca708a9b01d/apiSpec/new?filename=CatLibrary_IAnimal_Eat__1___0_.md&value=---%0Auid%3A%20CatLibrary.IAnimal.Eat%60%601(%60%600)%0Asummary%3A%20'*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax'%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A) [View Source](https://github.com/KiaTam/APIs-DocFx-to-Wiki/blob/713e7915001023e558d8749e11363ca708a9b01d/src/SampleClass1/CatLibrary/Class1.cs/#L41)
+ |
+
+| [Improve this Doc](https://github.com/KiaTam/APIs-DocFx-to-Wiki/new/cbaf62176ea918a328f2f0a84883be8aed4cf301/apiSpec/new?filename=CatLibrary_IAnimal_Eat__1___0_.md&value=---%0Auid%3A%20CatLibrary.IAnimal.Eat%60%601(%60%600)%0Asummary%3A%20'*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax'%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A) [View Source](https://github.com/KiaTam/APIs-DocFx-to-Wiki/blob/cbaf62176ea918a328f2f0a84883be8aed4cf301/src/SampleClass1/CatLibrary/Class1.cs/#L41)
 
 #### Eat<Tool>(Tool)
 
@@ -120,29 +107,23 @@ Overload method of eat. This define the animal eat by which tool.
 
 ##### Parameters
 
-Type
-
-Name
-
-Description
-
-Tool
-
-tool
-
+| Type | Name | Description |
+| --- | --- | --- |
+| Tool | tool | 
 Tool name.
+
+ |
 
 ##### Type Parameters
 
-Name
-
-Description
-
-Tool
-
+| Name | Description |
+| --- | --- |
+| Tool | 
 It's a class type.
 
-*   [Improve this Doc](https://github.com/KiaTam/APIs-DocFx-to-Wiki/new/713e7915001023e558d8749e11363ca708a9b01d/apiSpec/new?filename=CatLibrary_IAnimal.md&value=---%0Auid%3A%20CatLibrary.IAnimal%0Asummary%3A%20'*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax'%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A)
-*   [View Source](https://github.com/KiaTam/APIs-DocFx-to-Wiki/blob/713e7915001023e558d8749e11363ca708a9b01d/src/SampleClass1/CatLibrary/Class1.cs/#L16)
+ |
+
+*   [Improve this Doc](https://github.com/KiaTam/APIs-DocFx-to-Wiki/new/cbaf62176ea918a328f2f0a84883be8aed4cf301/apiSpec/new?filename=CatLibrary_IAnimal.md&value=---%0Auid%3A%20CatLibrary.IAnimal%0Asummary%3A%20'*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax'%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A)
+*   [View Source](https://github.com/KiaTam/APIs-DocFx-to-Wiki/blob/cbaf62176ea918a328f2f0a84883be8aed4cf301/src/SampleClass1/CatLibrary/Class1.cs/#L16)
 
 [Back to top](#top) Generated by **DocFX**
