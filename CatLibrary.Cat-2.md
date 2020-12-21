@@ -69,7 +69,7 @@ As you see, here we bring in **pointer** so we need to add `unsafe` keyword.
 
 ### Constructors
 
-| [Improve this Doc](https://github.com/KiaTam/APIs-DocFx-to-Wiki/new/c4f3e92c19a2551b27e43780b865ca54e6959591/apiSpec/new?filename=CatLibrary_Cat_2__ctor.md&value=---%0Auid%3A%20CatLibrary.Cat%602.%23ctor%0Asummary%3A%20'*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax'%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A) [View Source](https://github.com/KiaTam/APIs-DocFx-to-Wiki/blob/c4f3e92c19a2551b27e43780b865ca54e6959591/src/SampleClass1/CatLibrary/Class1.cs/#L122)
+| [Improve this Doc](https://github.com/KiaTam/APIs-DocFx-to-Wiki/new/713e7915001023e558d8749e11363ca708a9b01d/apiSpec/new?filename=CatLibrary_Cat_2__ctor.md&value=---%0Auid%3A%20CatLibrary.Cat%602.%23ctor%0Asummary%3A%20'*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax'%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A) [View Source](https://github.com/KiaTam/APIs-DocFx-to-Wiki/blob/713e7915001023e558d8749e11363ca708a9b01d/src/SampleClass1/CatLibrary/Class1.cs/#L122)
 
 #### Cat()
 
@@ -79,7 +79,7 @@ Default constructor.
 
     public Cat()
 
-| [Improve this Doc](https://github.com/KiaTam/APIs-DocFx-to-Wiki/new/c4f3e92c19a2551b27e43780b865ca54e6959591/apiSpec/new?filename=CatLibrary_Cat_2__ctor__0_.md&value=---%0Auid%3A%20CatLibrary.Cat%602.%23ctor(%600)%0Asummary%3A%20'*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax'%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A) [View Source](https://github.com/KiaTam/APIs-DocFx-to-Wiki/blob/c4f3e92c19a2551b27e43780b865ca54e6959591/src/SampleClass1/CatLibrary/Class1.cs/#L128)
+| [Improve this Doc](https://github.com/KiaTam/APIs-DocFx-to-Wiki/new/713e7915001023e558d8749e11363ca708a9b01d/apiSpec/new?filename=CatLibrary_Cat_2__ctor__0_.md&value=---%0Auid%3A%20CatLibrary.Cat%602.%23ctor(%600)%0Asummary%3A%20'*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax'%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A) [View Source](https://github.com/KiaTam/APIs-DocFx-to-Wiki/blob/713e7915001023e558d8749e11363ca708a9b01d/src/SampleClass1/CatLibrary/Class1.cs/#L128)
 
 #### Cat(T)
 
@@ -103,7 +103,7 @@ ownType
 
 This parameter type defined by class.
 
-| [Improve this Doc](https://github.com/KiaTam/APIs-DocFx-to-Wiki/new/c4f3e92c19a2551b27e43780b865ca54e6959591/apiSpec/new?filename=CatLibrary_Cat_2__ctor_System_String_System_Int32__System_String_System_Boolean_.md&value=---%0Auid%3A%20CatLibrary.Cat%602.%23ctor(System.String%2CSystem.Int32%40%2CSystem.String%2CSystem.Boolean)%0Asummary%3A%20'*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax'%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A) [View Source](https://github.com/KiaTam/APIs-DocFx-to-Wiki/blob/c4f3e92c19a2551b27e43780b865ca54e6959591/src/SampleClass1/CatLibrary/Class1.cs/#L137)
+| [Improve this Doc](https://github.com/KiaTam/APIs-DocFx-to-Wiki/new/713e7915001023e558d8749e11363ca708a9b01d/apiSpec/new?filename=CatLibrary_Cat_2__ctor_System_String_System_Int32__System_String_System_Boolean_.md&value=---%0Auid%3A%20CatLibrary.Cat%602.%23ctor(System.String%2CSystem.Int32%40%2CSystem.String%2CSystem.Boolean)%0Asummary%3A%20'*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax'%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A) [View Source](https://github.com/KiaTam/APIs-DocFx-to-Wiki/blob/713e7915001023e558d8749e11363ca708a9b01d/src/SampleClass1/CatLibrary/Class1.cs/#L137)
 
 #### Cat(String, out Int32, String, Boolean)
 
@@ -147,7 +147,7 @@ It's an in parameter.
 
 ### Fields
 
-| [Improve this Doc](https://github.com/KiaTam/APIs-DocFx-to-Wiki/new/c4f3e92c19a2551b27e43780b865ca54e6959591/apiSpec/new?filename=CatLibrary_Cat_2_isHealthy.md&value=---%0Auid%3A%20CatLibrary.Cat%602.isHealthy%0Asummary%3A%20'*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax'%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A) [View Source](https://github.com/KiaTam/APIs-DocFx-to-Wiki/blob/c4f3e92c19a2551b27e43780b865ca54e6959591/src/SampleClass1/CatLibrary/Class1.cs/#L231)
+| [Improve this Doc](https://github.com/KiaTam/APIs-DocFx-to-Wiki/new/713e7915001023e558d8749e11363ca708a9b01d/apiSpec/new?filename=CatLibrary_Cat_2_isHealthy.md&value=---%0Auid%3A%20CatLibrary.Cat%602.isHealthy%0Asummary%3A%20'*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax'%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A) [View Source](https://github.com/KiaTam/APIs-DocFx-to-Wiki/blob/713e7915001023e558d8749e11363ca708a9b01d/src/SampleClass1/CatLibrary/Class1.cs/#L231)
 
 #### isHealthy
 
@@ -167,7 +167,7 @@ Description
 
 ### Properties
 
-| [Improve this Doc](https://github.com/KiaTam/APIs-DocFx-to-Wiki/new/c4f3e92c19a2551b27e43780b865ca54e6959591/apiSpec/new?filename=CatLibrary_Cat_2_Age.md&value=---%0Auid%3A%20CatLibrary.Cat%602.Age%0Asummary%3A%20'*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax'%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A) [View Source](https://github.com/KiaTam/APIs-DocFx-to-Wiki/blob/c4f3e92c19a2551b27e43780b865ca54e6959591/src/SampleClass1/CatLibrary/Class1.cs/#L213)
+| [Improve this Doc](https://github.com/KiaTam/APIs-DocFx-to-Wiki/new/713e7915001023e558d8749e11363ca708a9b01d/apiSpec/new?filename=CatLibrary_Cat_2_Age.md&value=---%0Auid%3A%20CatLibrary.Cat%602.Age%0Asummary%3A%20'*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax'%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A) [View Source](https://github.com/KiaTam/APIs-DocFx-to-Wiki/blob/713e7915001023e558d8749e11363ca708a9b01d/src/SampleClass1/CatLibrary/Class1.cs/#L213)
 
 #### Age
 
@@ -185,7 +185,7 @@ Description
 
 [Int32](https://docs.microsoft.com/dotnet/api/system.int32)
 
-| [Improve this Doc](https://github.com/KiaTam/APIs-DocFx-to-Wiki/new/c4f3e92c19a2551b27e43780b865ca54e6959591/apiSpec/new?filename=CatLibrary_Cat_2_Item_System_String_.md&value=---%0Auid%3A%20CatLibrary.Cat%602.Item(System.String)%0Asummary%3A%20'*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax'%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A) [View Source](https://github.com/KiaTam/APIs-DocFx-to-Wiki/blob/c4f3e92c19a2551b27e43780b865ca54e6959591/src/SampleClass1/CatLibrary/Class1.cs/#L204)
+| [Improve this Doc](https://github.com/KiaTam/APIs-DocFx-to-Wiki/new/713e7915001023e558d8749e11363ca708a9b01d/apiSpec/new?filename=CatLibrary_Cat_2_Item_System_String_.md&value=---%0Auid%3A%20CatLibrary.Cat%602.Item(System.String)%0Asummary%3A%20'*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax'%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A) [View Source](https://github.com/KiaTam/APIs-DocFx-to-Wiki/blob/713e7915001023e558d8749e11363ca708a9b01d/src/SampleClass1/CatLibrary/Class1.cs/#L204)
 
 #### Item\[String\]
 
@@ -219,7 +219,7 @@ Description
 
 Cat's number.
 
-| [Improve this Doc](https://github.com/KiaTam/APIs-DocFx-to-Wiki/new/c4f3e92c19a2551b27e43780b865ca54e6959591/apiSpec/new?filename=CatLibrary_Cat_2_Name.md&value=---%0Auid%3A%20CatLibrary.Cat%602.Name%0Asummary%3A%20'*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax'%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A) [View Source](https://github.com/KiaTam/APIs-DocFx-to-Wiki/blob/c4f3e92c19a2551b27e43780b865ca54e6959591/src/SampleClass1/CatLibrary/Class1.cs/#L255)
+| [Improve this Doc](https://github.com/KiaTam/APIs-DocFx-to-Wiki/new/713e7915001023e558d8749e11363ca708a9b01d/apiSpec/new?filename=CatLibrary_Cat_2_Name.md&value=---%0Auid%3A%20CatLibrary.Cat%602.Name%0Asummary%3A%20'*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax'%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A) [View Source](https://github.com/KiaTam/APIs-DocFx-to-Wiki/blob/713e7915001023e558d8749e11363ca708a9b01d/src/SampleClass1/CatLibrary/Class1.cs/#L255)
 
 #### Name
 
@@ -239,7 +239,7 @@ Description
 
 ### Methods
 
-| [Improve this Doc](https://github.com/KiaTam/APIs-DocFx-to-Wiki/new/c4f3e92c19a2551b27e43780b865ca54e6959591/apiSpec/new?filename=CatLibrary_Cat_2_CalculateFood_DateTime_.md&value=---%0Auid%3A%20CatLibrary.Cat%602.CalculateFood(DateTime)%0Asummary%3A%20'*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax'%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A) [View Source](https://github.com/KiaTam/APIs-DocFx-to-Wiki/blob/c4f3e92c19a2551b27e43780b865ca54e6959591/src/SampleClass1/CatLibrary/Class1.cs/#L145)
+| [Improve this Doc](https://github.com/KiaTam/APIs-DocFx-to-Wiki/new/713e7915001023e558d8749e11363ca708a9b01d/apiSpec/new?filename=CatLibrary_Cat_2_CalculateFood_DateTime_.md&value=---%0Auid%3A%20CatLibrary.Cat%602.CalculateFood(DateTime)%0Asummary%3A%20'*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax'%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A) [View Source](https://github.com/KiaTam/APIs-DocFx-to-Wiki/blob/713e7915001023e558d8749e11363ca708a9b01d/src/SampleClass1/CatLibrary/Class1.cs/#L145)
 
 #### CalculateFood(DateTime)
 
@@ -273,7 +273,7 @@ Dictionary<[String](https://docs.microsoft.com/dotnet/api/system.string), List<[
 
 It's a relationship map of different kind food.
 
-| [Improve this Doc](https://github.com/KiaTam/APIs-DocFx-to-Wiki/new/c4f3e92c19a2551b27e43780b865ca54e6959591/apiSpec/new?filename=CatLibrary_Cat_2_Equals_System_Object_.md&value=---%0Auid%3A%20CatLibrary.Cat%602.Equals(System.Object)%0Asummary%3A%20'*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax'%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A) [View Source](https://github.com/KiaTam/APIs-DocFx-to-Wiki/blob/c4f3e92c19a2551b27e43780b865ca54e6959591/src/SampleClass1/CatLibrary/Class1.cs/#L165)
+| [Improve this Doc](https://github.com/KiaTam/APIs-DocFx-to-Wiki/new/713e7915001023e558d8749e11363ca708a9b01d/apiSpec/new?filename=CatLibrary_Cat_2_Equals_System_Object_.md&value=---%0Auid%3A%20CatLibrary.Cat%602.Equals(System.Object)%0Asummary%3A%20'*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax'%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A) [View Source](https://github.com/KiaTam/APIs-DocFx-to-Wiki/blob/713e7915001023e558d8749e11363ca708a9b01d/src/SampleClass1/CatLibrary/Class1.cs/#L165)
 
 #### Equals(Object)
 
@@ -307,7 +307,7 @@ Description
 
 The return value tell you whehter the compare operation is successful.
 
-| [Improve this Doc](https://github.com/KiaTam/APIs-DocFx-to-Wiki/new/c4f3e92c19a2551b27e43780b865ca54e6959591/apiSpec/new?filename=CatLibrary_Cat_2_GetTailLength_System_Int32__System_Object___.md&value=---%0Auid%3A%20CatLibrary.Cat%602.GetTailLength(System.Int32*%2CSystem.Object%5B%5D)%0Asummary%3A%20'*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax'%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A) [View Source](https://github.com/KiaTam/APIs-DocFx-to-Wiki/blob/c4f3e92c19a2551b27e43780b865ca54e6959591/src/SampleClass1/CatLibrary/Class1.cs/#L174)
+| [Improve this Doc](https://github.com/KiaTam/APIs-DocFx-to-Wiki/new/713e7915001023e558d8749e11363ca708a9b01d/apiSpec/new?filename=CatLibrary_Cat_2_GetTailLength_System_Int32__System_Object___.md&value=---%0Auid%3A%20CatLibrary.Cat%602.GetTailLength(System.Int32*%2CSystem.Object%5B%5D)%0Asummary%3A%20'*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax'%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A) [View Source](https://github.com/KiaTam/APIs-DocFx-to-Wiki/blob/713e7915001023e558d8749e11363ca708a9b01d/src/SampleClass1/CatLibrary/Class1.cs/#L174)
 
 #### GetTailLength(Int32\*, Object\[\])
 
@@ -347,7 +347,7 @@ Description
 
 Return cat tail's length.
 
-| [Improve this Doc](https://github.com/KiaTam/APIs-DocFx-to-Wiki/new/c4f3e92c19a2551b27e43780b865ca54e6959591/apiSpec/new?filename=CatLibrary_Cat_2_Jump__0__1_System_Boolean__.md&value=---%0Auid%3A%20CatLibrary.Cat%602.Jump(%600%2C%601%2CSystem.Boolean%40)%0Asummary%3A%20'*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax'%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A) [View Source](https://github.com/KiaTam/APIs-DocFx-to-Wiki/blob/c4f3e92c19a2551b27e43780b865ca54e6959591/src/SampleClass1/CatLibrary/Class1.cs/#L154)
+| [Improve this Doc](https://github.com/KiaTam/APIs-DocFx-to-Wiki/new/713e7915001023e558d8749e11363ca708a9b01d/apiSpec/new?filename=CatLibrary_Cat_2_Jump__0__1_System_Boolean__.md&value=---%0Auid%3A%20CatLibrary.Cat%602.Jump(%600%2C%601%2CSystem.Boolean%40)%0Asummary%3A%20'*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax'%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A) [View Source](https://github.com/KiaTam/APIs-DocFx-to-Wiki/blob/713e7915001023e558d8749e11363ca708a9b01d/src/SampleClass1/CatLibrary/Class1.cs/#L154)
 
 #### Jump(T, K, ref Boolean)
 
@@ -385,7 +385,7 @@ Hint whether this cat has cheat mode.
 
 ### Events
 
-| [Improve this Doc](https://github.com/KiaTam/APIs-DocFx-to-Wiki/new/c4f3e92c19a2551b27e43780b865ca54e6959591/apiSpec/new?filename=CatLibrary_Cat_2_ownEat.md&value=---%0Auid%3A%20CatLibrary.Cat%602.ownEat%0Asummary%3A%20'*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax'%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A) [View Source](https://github.com/KiaTam/APIs-DocFx-to-Wiki/blob/c4f3e92c19a2551b27e43780b865ca54e6959591/src/SampleClass1/CatLibrary/Class1.cs/#L223)
+| [Improve this Doc](https://github.com/KiaTam/APIs-DocFx-to-Wiki/new/713e7915001023e558d8749e11363ca708a9b01d/apiSpec/new?filename=CatLibrary_Cat_2_ownEat.md&value=---%0Auid%3A%20CatLibrary.Cat%602.ownEat%0Asummary%3A%20'*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax'%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A) [View Source](https://github.com/KiaTam/APIs-DocFx-to-Wiki/blob/713e7915001023e558d8749e11363ca708a9b01d/src/SampleClass1/CatLibrary/Class1.cs/#L223)
 
 #### ownEat
 
@@ -405,7 +405,7 @@ EventHandler
 
 ### Operators
 
-| [Improve this Doc](https://github.com/KiaTam/APIs-DocFx-to-Wiki/new/c4f3e92c19a2551b27e43780b865ca54e6959591/apiSpec/new?filename=CatLibrary_Cat_2_op_Addition_CatLibrary_Cat__0__1__System_Int32_.md&value=---%0Auid%3A%20CatLibrary.Cat%602.op_Addition(CatLibrary.Cat%7B%600%2C%601%7D%2CSystem.Int32)%0Asummary%3A%20'*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax'%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A) [View Source](https://github.com/KiaTam/APIs-DocFx-to-Wiki/blob/c4f3e92c19a2551b27e43780b865ca54e6959591/src/SampleClass1/CatLibrary/Class1.cs/#L183)
+| [Improve this Doc](https://github.com/KiaTam/APIs-DocFx-to-Wiki/new/713e7915001023e558d8749e11363ca708a9b01d/apiSpec/new?filename=CatLibrary_Cat_2_op_Addition_CatLibrary_Cat__0__1__System_Int32_.md&value=---%0Auid%3A%20CatLibrary.Cat%602.op_Addition(CatLibrary.Cat%7B%600%2C%601%7D%2CSystem.Int32)%0Asummary%3A%20'*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax'%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A) [View Source](https://github.com/KiaTam/APIs-DocFx-to-Wiki/blob/713e7915001023e558d8749e11363ca708a9b01d/src/SampleClass1/CatLibrary/Class1.cs/#L183)
 
 #### Addition(Cat<T, K>, Int32)
 
@@ -443,7 +443,7 @@ Description
 
 Result with _int_ type.
 
-| [Improve this Doc](https://github.com/KiaTam/APIs-DocFx-to-Wiki/new/c4f3e92c19a2551b27e43780b865ca54e6959591/apiSpec/new?filename=CatLibrary_Cat_2_op_Explicit_CatLibrary_Cat__0__1___CatLibrary_Tom.md&value=---%0Auid%3A%20CatLibrary.Cat%602.op_Explicit(CatLibrary.Cat%7B%600%2C%601%7D)~CatLibrary.Tom%0Asummary%3A%20'*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax'%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A) [View Source](https://github.com/KiaTam/APIs-DocFx-to-Wiki/blob/c4f3e92c19a2551b27e43780b865ca54e6959591/src/SampleClass1/CatLibrary/Class1.cs/#L196)
+| [Improve this Doc](https://github.com/KiaTam/APIs-DocFx-to-Wiki/new/713e7915001023e558d8749e11363ca708a9b01d/apiSpec/new?filename=CatLibrary_Cat_2_op_Explicit_CatLibrary_Cat__0__1___CatLibrary_Tom.md&value=---%0Auid%3A%20CatLibrary.Cat%602.op_Explicit(CatLibrary.Cat%7B%600%2C%601%7D)~CatLibrary.Tom%0Asummary%3A%20'*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax'%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A) [View Source](https://github.com/KiaTam/APIs-DocFx-to-Wiki/blob/713e7915001023e558d8749e11363ca708a9b01d/src/SampleClass1/CatLibrary/Class1.cs/#L196)
 
 #### Explicit(Cat<T, K> to Tom)
 
@@ -479,7 +479,7 @@ Description
 
 Advanced class type of cat.
 
-| [Improve this Doc](https://github.com/KiaTam/APIs-DocFx-to-Wiki/new/c4f3e92c19a2551b27e43780b865ca54e6959591/apiSpec/new?filename=CatLibrary_Cat_2_op_Subtraction_CatLibrary_Cat__0__1__System_Int32_.md&value=---%0Auid%3A%20CatLibrary.Cat%602.op_Subtraction(CatLibrary.Cat%7B%600%2C%601%7D%2CSystem.Int32)%0Asummary%3A%20'*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax'%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A) [View Source](https://github.com/KiaTam/APIs-DocFx-to-Wiki/blob/c4f3e92c19a2551b27e43780b865ca54e6959591/src/SampleClass1/CatLibrary/Class1.cs/#L188)
+| [Improve this Doc](https://github.com/KiaTam/APIs-DocFx-to-Wiki/new/713e7915001023e558d8749e11363ca708a9b01d/apiSpec/new?filename=CatLibrary_Cat_2_op_Subtraction_CatLibrary_Cat__0__1__System_Int32_.md&value=---%0Auid%3A%20CatLibrary.Cat%602.op_Subtraction(CatLibrary.Cat%7B%600%2C%601%7D%2CSystem.Int32)%0Asummary%3A%20'*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax'%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A) [View Source](https://github.com/KiaTam/APIs-DocFx-to-Wiki/blob/713e7915001023e558d8749e11363ca708a9b01d/src/SampleClass1/CatLibrary/Class1.cs/#L188)
 
 #### Subtraction(Cat<T, K>, Int32)
 
@@ -515,7 +515,7 @@ Description
 
 ### Explicit Interface Implementations
 
-| [Improve this Doc](https://github.com/KiaTam/APIs-DocFx-to-Wiki/new/c4f3e92c19a2551b27e43780b865ca54e6959591/apiSpec/new?filename=CatLibrary_Cat_2_CatLibrary_IAnimal_Eat.md&value=---%0Auid%3A%20CatLibrary.Cat%602.CatLibrary%23IAnimal%23Eat%0Asummary%3A%20'*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax'%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A) [View Source](https://github.com/KiaTam/APIs-DocFx-to-Wiki/blob/c4f3e92c19a2551b27e43780b865ca54e6959591/src/SampleClass1/CatLibrary/Class1.cs/#L237)
+| [Improve this Doc](https://github.com/KiaTam/APIs-DocFx-to-Wiki/new/713e7915001023e558d8749e11363ca708a9b01d/apiSpec/new?filename=CatLibrary_Cat_2_CatLibrary_IAnimal_Eat.md&value=---%0Auid%3A%20CatLibrary.Cat%602.CatLibrary%23IAnimal%23Eat%0Asummary%3A%20'*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax'%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A) [View Source](https://github.com/KiaTam/APIs-DocFx-to-Wiki/blob/713e7915001023e558d8749e11363ca708a9b01d/src/SampleClass1/CatLibrary/Class1.cs/#L237)
 
 #### IAnimal.Eat()
 
@@ -525,7 +525,7 @@ EII method.
 
     void IAnimal.Eat()
 
-| [Improve this Doc](https://github.com/KiaTam/APIs-DocFx-to-Wiki/new/c4f3e92c19a2551b27e43780b865ca54e6959591/apiSpec/new?filename=CatLibrary_Cat_2_CatLibrary_IAnimal_Eat_System_String_.md&value=---%0Auid%3A%20CatLibrary.Cat%602.CatLibrary%23IAnimal%23Eat(System.String)%0Asummary%3A%20'*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax'%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A) [View Source](https://github.com/KiaTam/APIs-DocFx-to-Wiki/blob/c4f3e92c19a2551b27e43780b865ca54e6959591/src/SampleClass1/CatLibrary/Class1.cs/#L249)
+| [Improve this Doc](https://github.com/KiaTam/APIs-DocFx-to-Wiki/new/713e7915001023e558d8749e11363ca708a9b01d/apiSpec/new?filename=CatLibrary_Cat_2_CatLibrary_IAnimal_Eat_System_String_.md&value=---%0Auid%3A%20CatLibrary.Cat%602.CatLibrary%23IAnimal%23Eat(System.String)%0Asummary%3A%20'*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax'%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A) [View Source](https://github.com/KiaTam/APIs-DocFx-to-Wiki/blob/713e7915001023e558d8749e11363ca708a9b01d/src/SampleClass1/CatLibrary/Class1.cs/#L249)
 
 #### IAnimal.Eat(String)
 
@@ -549,7 +549,7 @@ food
 
 Food to eat
 
-| [Improve this Doc](https://github.com/KiaTam/APIs-DocFx-to-Wiki/new/c4f3e92c19a2551b27e43780b865ca54e6959591/apiSpec/new?filename=CatLibrary_Cat_2_CatLibrary_IAnimal_Eat__1___0_.md&value=---%0Auid%3A%20CatLibrary.Cat%602.CatLibrary%23IAnimal%23Eat%60%601(%60%600)%0Asummary%3A%20'*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax'%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A) [View Source](https://github.com/KiaTam/APIs-DocFx-to-Wiki/blob/c4f3e92c19a2551b27e43780b865ca54e6959591/src/SampleClass1/CatLibrary/Class1.cs/#L243)
+| [Improve this Doc](https://github.com/KiaTam/APIs-DocFx-to-Wiki/new/713e7915001023e558d8749e11363ca708a9b01d/apiSpec/new?filename=CatLibrary_Cat_2_CatLibrary_IAnimal_Eat__1___0_.md&value=---%0Auid%3A%20CatLibrary.Cat%602.CatLibrary%23IAnimal%23Eat%60%601(%60%600)%0Asummary%3A%20'*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax'%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A) [View Source](https://github.com/KiaTam/APIs-DocFx-to-Wiki/blob/713e7915001023e558d8749e11363ca708a9b01d/src/SampleClass1/CatLibrary/Class1.cs/#L243)
 
 #### IAnimal.Eat<Tool>(Tool)
 
@@ -584,7 +584,7 @@ Tool
 
 Tool for eat.
 
-| [Improve this Doc](https://github.com/KiaTam/APIs-DocFx-to-Wiki/new/c4f3e92c19a2551b27e43780b865ca54e6959591/apiSpec/new?filename=CatLibrary_Cat_2_CatLibrary_IAnimal_Item_System_Int32_.md&value=---%0Auid%3A%20CatLibrary.Cat%602.CatLibrary%23IAnimal%23Item(System.Int32)%0Asummary%3A%20'*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax'%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A) [View Source](https://github.com/KiaTam/APIs-DocFx-to-Wiki/blob/c4f3e92c19a2551b27e43780b865ca54e6959591/src/SampleClass1/CatLibrary/Class1.cs/#L262)
+| [Improve this Doc](https://github.com/KiaTam/APIs-DocFx-to-Wiki/new/713e7915001023e558d8749e11363ca708a9b01d/apiSpec/new?filename=CatLibrary_Cat_2_CatLibrary_IAnimal_Item_System_Int32_.md&value=---%0Auid%3A%20CatLibrary.Cat%602.CatLibrary%23IAnimal%23Item(System.Int32)%0Asummary%3A%20'*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax'%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A) [View Source](https://github.com/KiaTam/APIs-DocFx-to-Wiki/blob/713e7915001023e558d8749e11363ca708a9b01d/src/SampleClass1/CatLibrary/Class1.cs/#L262)
 
 #### IAnimal.Item\[Int32\]
 
@@ -618,7 +618,7 @@ Description
 
 Cat's name.
 
-| [Improve this Doc](https://github.com/KiaTam/APIs-DocFx-to-Wiki/new/c4f3e92c19a2551b27e43780b865ca54e6959591/apiSpec/new?filename=CatLibrary_Cat_2_CatLibrary_ICat_eat.md&value=---%0Auid%3A%20CatLibrary.Cat%602.CatLibrary%23ICat%23eat%0Asummary%3A%20'*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax'%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A) [View Source](https://github.com/KiaTam/APIs-DocFx-to-Wiki/blob/c4f3e92c19a2551b27e43780b865ca54e6959591/src/SampleClass1/CatLibrary/Class1.cs/#L268)
+| [Improve this Doc](https://github.com/KiaTam/APIs-DocFx-to-Wiki/new/713e7915001023e558d8749e11363ca708a9b01d/apiSpec/new?filename=CatLibrary_Cat_2_CatLibrary_ICat_eat.md&value=---%0Auid%3A%20CatLibrary.Cat%602.CatLibrary%23ICat%23eat%0Asummary%3A%20'*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax'%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A) [View Source](https://github.com/KiaTam/APIs-DocFx-to-Wiki/blob/713e7915001023e558d8749e11363ca708a9b01d/src/SampleClass1/CatLibrary/Class1.cs/#L268)
 
 #### ICat.eat
 
@@ -642,7 +642,7 @@ EventHandler
 
 [IAnimal](CatLibrary.IAnimal.html)
 
-*   [Improve this Doc](https://github.com/KiaTam/APIs-DocFx-to-Wiki/new/c4f3e92c19a2551b27e43780b865ca54e6959591/apiSpec/new?filename=CatLibrary_Cat_2.md&value=---%0Auid%3A%20CatLibrary.Cat%602%0Asummary%3A%20'*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax'%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A)
-*   [View Source](https://github.com/KiaTam/APIs-DocFx-to-Wiki/blob/c4f3e92c19a2551b27e43780b865ca54e6959591/src/SampleClass1/CatLibrary/Class1.cs/#L113)
+*   [Improve this Doc](https://github.com/KiaTam/APIs-DocFx-to-Wiki/new/713e7915001023e558d8749e11363ca708a9b01d/apiSpec/new?filename=CatLibrary_Cat_2.md&value=---%0Auid%3A%20CatLibrary.Cat%602%0Asummary%3A%20'*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax'%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A)
+*   [View Source](https://github.com/KiaTam/APIs-DocFx-to-Wiki/blob/713e7915001023e558d8749e11363ca708a9b01d/src/SampleClass1/CatLibrary/Class1.cs/#L113)
 
 [Back to top](#top) Generated by **DocFX**
