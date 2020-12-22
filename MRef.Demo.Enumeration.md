@@ -1,4 +1,4 @@
-﻿   Namespace MRef.Demo.Enumeration | docfx seed website           
+﻿   Namespace MRef.Demo.Enumeration          
 
 Toggle navigation [![](../logo.svg)](../index.html) 
 

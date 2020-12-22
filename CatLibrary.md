@@ -1,4 +1,4 @@
-﻿   Namespace CatLibrary | docfx seed website           
+﻿   Namespace CatLibrary          
 
 Toggle navigation [![](../logo.svg)](../index.html) 
 

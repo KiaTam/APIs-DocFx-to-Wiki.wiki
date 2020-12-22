@@ -1,4 +1,4 @@
-﻿   Namespace Microsoft.DevDiv | docfx seed website           
+﻿   Namespace Microsoft.DevDiv          
 
 Toggle navigation [![](../logo.svg)](../index.html) 
 

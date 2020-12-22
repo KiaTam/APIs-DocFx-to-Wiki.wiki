@@ -1,4 +1,4 @@
-﻿   Namespace DotnetNew | docfx seed website           
+﻿   Namespace DotnetNew          
 
 Toggle navigation [![](../logo.svg)](../index.html) 
 
