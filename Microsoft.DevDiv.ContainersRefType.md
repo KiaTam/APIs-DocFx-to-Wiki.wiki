@@ -33,7 +33,7 @@ Struct ContainersRefType
 
 ### Fields
 
-| [Improve this Doc](https://github.com/KiaTam/APIs-DocFx-to-Wiki/new/b654232a20e9cd20a4d7d5153e5c08866485eced/apiSpec/new?filename=Microsoft_DevDiv_ContainersRefType_ColorCount.md&value=---%0Auid%3A%20Microsoft.DevDiv.ContainersRefType.ColorCount%0Asummary%3A%20'*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax'%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A) [View Source](https://github.com/KiaTam/APIs-DocFx-to-Wiki/blob/b654232a20e9cd20a4d7d5153e5c08866485eced/src/SampleClass1/BaseClass/BaseClass.cs/#L18)
+| [Improve this Doc](https://github.com/KiaTam/APIs-DocFx-to-Wiki/new/1a8cd73ea4c208de9c0e346abb28dfb235c0923d/apiSpec/new?filename=Microsoft_DevDiv_ContainersRefType_ColorCount.md&value=---%0Auid%3A%20Microsoft.DevDiv.ContainersRefType.ColorCount%0Asummary%3A%20'*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax'%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A) [View Source](https://github.com/KiaTam/APIs-DocFx-to-Wiki/blob/1a8cd73ea4c208de9c0e346abb28dfb235c0923d/src/SampleClass1/BaseClass/BaseClass.cs/#L18)
 
 #### ColorCount
 
@@ -51,7 +51,7 @@ ColorCount
 
 ### Properties
 
-| [Improve this Doc](https://github.com/KiaTam/APIs-DocFx-to-Wiki/new/b654232a20e9cd20a4d7d5153e5c08866485eced/apiSpec/new?filename=Microsoft_DevDiv_ContainersRefType_GetColorCount.md&value=---%0Auid%3A%20Microsoft.DevDiv.ContainersRefType.GetColorCount%0Asummary%3A%20'*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax'%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A) [View Source](https://github.com/KiaTam/APIs-DocFx-to-Wiki/blob/b654232a20e9cd20a4d7d5153e5c08866485eced/src/SampleClass1/BaseClass/BaseClass.cs/#L50)
+| [Improve this Doc](https://github.com/KiaTam/APIs-DocFx-to-Wiki/new/1a8cd73ea4c208de9c0e346abb28dfb235c0923d/apiSpec/new?filename=Microsoft_DevDiv_ContainersRefType_GetColorCount.md&value=---%0Auid%3A%20Microsoft.DevDiv.ContainersRefType.GetColorCount%0Asummary%3A%20'*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax'%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A) [View Source](https://github.com/KiaTam/APIs-DocFx-to-Wiki/blob/1a8cd73ea4c208de9c0e346abb28dfb235c0923d/src/SampleClass1/BaseClass/BaseClass.cs/#L50)
 
 #### GetColorCount
 
@@ -69,7 +69,7 @@ GetColorCount
 
 ### Methods
 
-| [Improve this Doc](https://github.com/KiaTam/APIs-DocFx-to-Wiki/new/b654232a20e9cd20a4d7d5153e5c08866485eced/apiSpec/new?filename=Microsoft_DevDiv_ContainersRefType_ContainersRefTypeNonRefMethod_System_Object___.md&value=---%0Auid%3A%20Microsoft.DevDiv.ContainersRefType.ContainersRefTypeNonRefMethod(System.Object%5B%5D)%0Asummary%3A%20'*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax'%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A) [View Source](https://github.com/KiaTam/APIs-DocFx-to-Wiki/blob/b654232a20e9cd20a4d7d5153e5c08866485eced/src/SampleClass1/BaseClass/BaseClass.cs/#L68)
+| [Improve this Doc](https://github.com/KiaTam/APIs-DocFx-to-Wiki/new/1a8cd73ea4c208de9c0e346abb28dfb235c0923d/apiSpec/new?filename=Microsoft_DevDiv_ContainersRefType_ContainersRefTypeNonRefMethod_System_Object___.md&value=---%0Auid%3A%20Microsoft.DevDiv.ContainersRefType.ContainersRefTypeNonRefMethod(System.Object%5B%5D)%0Asummary%3A%20'*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax'%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A) [View Source](https://github.com/KiaTam/APIs-DocFx-to-Wiki/blob/1a8cd73ea4c208de9c0e346abb28dfb235c0923d/src/SampleClass1/BaseClass/BaseClass.cs/#L68)
 
 #### ContainersRefTypeNonRefMethod(Object\[\])
 
@@ -95,7 +95,7 @@ array
 
 ### Events
 
-| [Improve this Doc](https://github.com/KiaTam/APIs-DocFx-to-Wiki/new/b654232a20e9cd20a4d7d5153e5c08866485eced/apiSpec/new?filename=Microsoft_DevDiv_ContainersRefType_ContainersRefTypeEventHandler.md&value=---%0Auid%3A%20Microsoft.DevDiv.ContainersRefType.ContainersRefTypeEventHandler%0Asummary%3A%20'*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax'%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A) [View Source](https://github.com/KiaTam/APIs-DocFx-to-Wiki/blob/b654232a20e9cd20a4d7d5153e5c08866485eced/src/SampleClass1/BaseClass/BaseClass.cs/#L86)
+| [Improve this Doc](https://github.com/KiaTam/APIs-DocFx-to-Wiki/new/1a8cd73ea4c208de9c0e346abb28dfb235c0923d/apiSpec/new?filename=Microsoft_DevDiv_ContainersRefType_ContainersRefTypeEventHandler.md&value=---%0Auid%3A%20Microsoft.DevDiv.ContainersRefType.ContainersRefTypeEventHandler%0Asummary%3A%20'*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax'%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A) [View Source](https://github.com/KiaTam/APIs-DocFx-to-Wiki/blob/1a8cd73ea4c208de9c0e346abb28dfb235c0923d/src/SampleClass1/BaseClass/BaseClass.cs/#L86)
 
 #### ContainersRefTypeEventHandler
 
@@ -109,7 +109,7 @@ array
 | --- | --- |
 | [EventHandler](https://docs.microsoft.com/dotnet/api/system.eventhandler) |  |
 
-*   [Improve this Doc](https://github.com/KiaTam/APIs-DocFx-to-Wiki/new/b654232a20e9cd20a4d7d5153e5c08866485eced/apiSpec/new?filename=Microsoft_DevDiv_ContainersRefType.md&value=---%0Auid%3A%20Microsoft.DevDiv.ContainersRefType%0Asummary%3A%20'*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax'%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A)
-*   [View Source](https://github.com/KiaTam/APIs-DocFx-to-Wiki/blob/b654232a20e9cd20a4d7d5153e5c08866485eced/src/SampleClass1/BaseClass/BaseClass.cs/#L12)
+*   [Improve this Doc](https://github.com/KiaTam/APIs-DocFx-to-Wiki/new/1a8cd73ea4c208de9c0e346abb28dfb235c0923d/apiSpec/new?filename=Microsoft_DevDiv_ContainersRefType.md&value=---%0Auid%3A%20Microsoft.DevDiv.ContainersRefType%0Asummary%3A%20'*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax'%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A)
+*   [View Source](https://github.com/KiaTam/APIs-DocFx-to-Wiki/blob/1a8cd73ea4c208de9c0e346abb28dfb235c0923d/src/SampleClass1/BaseClass/BaseClass.cs/#L12)
 
 [Back to top](#top) Generated by **DocFX**
