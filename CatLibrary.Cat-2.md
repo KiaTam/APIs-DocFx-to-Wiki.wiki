@@ -1,6 +1,6 @@
 ﻿   Class Cat<T, K>          
 
-Toggle navigation [![](../logo.svg)](../index) 
+Toggle navigation [![](../logo.svg)](../index.html) 
 
 [Show / Hide Table of Contents](#sidetoggle)
 
@@ -13,7 +13,7 @@ You can see mostly type of article within this class and you for more detail, pl
 
 this class is a template class. It has two Generic parameter. they are: `T` and `K`.
 
-The extension method of this class can refer to [ICatExtension](CatLibrary.ICatExtension) class
+The extension method of this class can refer to [ICatExtension](CatLibrary.ICatExtension.html) class
 
 ##### Inheritance
 
@@ -23,9 +23,9 @@ Cat<T, K>
 
 ##### Implements
 
-[ICat](CatLibrary.ICat)
+[ICat](CatLibrary.ICat.html)
 
-[IAnimal](CatLibrary.IAnimal)
+[IAnimal](CatLibrary.IAnimal.html)
 
 ##### Inherited Members
 

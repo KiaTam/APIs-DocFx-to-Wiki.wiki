@@ -1,6 +1,6 @@
 ﻿   Namespace CatLibrary          
 
-Toggle navigation [![](../logo.svg)](../index) 
+Toggle navigation [![](../logo.svg)](../index.html) 
 
 [Show / Hide Table of Contents](#sidetoggle)
 
@@ -9,7 +9,7 @@ Namespace CatLibrary
 
 ### Classes
 
-#### [Cat<T, K>](CatLibrary.Cat-2)
+#### [Cat<T, K>](CatLibrary.Cat-2.html)
 
 Here's main class of this _Demo_.
 
@@ -17,9 +17,9 @@ You can see mostly type of article within this class and you for more detail, pl
 
 this class is a template class. It has two Generic parameter. they are: `T` and `K`.
 
-The extension method of this class can refer to [ICatExtension](CatLibrary.ICatExtension) class
+The extension method of this class can refer to [ICatExtension](CatLibrary.ICatExtension.html) class
 
-#### [CatException<T>](CatLibrary.CatException-1)
+#### [CatException<T>](CatLibrary.CatException-1.html)
 
 #### [Complex<T, J>](CatLibrary.Complex-2.html)
 

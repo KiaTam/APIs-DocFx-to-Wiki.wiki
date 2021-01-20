@@ -1,6 +1,6 @@
 ﻿   Delegate FakeDelegate<T>          
 
-Toggle navigation [![](../logo.svg)](../index) 
+Toggle navigation [![](../logo.svg)](../index.html) 
 
 [Show / Hide Table of Contents](#sidetoggle)
 
@@ -9,7 +9,7 @@ Delegate FakeDelegate<T>
 
 Fake delegate
 
-###### **Namespace**: [CatLibrary](CatLibrary)
+###### **Namespace**: [CatLibrary](CatLibrary.html)
 
 ###### **Assembly**: cs.temp.dll.dll
 

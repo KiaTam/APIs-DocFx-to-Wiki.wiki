@@ -1,6 +1,6 @@
 ﻿   Delegate MRefNormalDelegate          
 
-Toggle navigation [![](../logo.svg)](../index) 
+Toggle navigation [![](../logo.svg)](../index.html) 
 
 [Show / Hide Table of Contents](#sidetoggle)
 
@@ -9,7 +9,7 @@ Delegate MRefNormalDelegate
 
 Delegate in the namespace
 
-###### **Namespace**: [CatLibrary](CatLibrary)
+###### **Namespace**: [CatLibrary](CatLibrary.html)
 
 ###### **Assembly**: cs.temp.dll.dll
 

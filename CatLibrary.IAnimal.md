@@ -1,6 +1,6 @@
 ﻿   Interface IAnimal          
 
-Toggle navigation [![](../logo.svg)](../index) 
+Toggle navigation [![](../logo.svg)](../index.html) 
 
 [Show / Hide Table of Contents](#sidetoggle)
 
@@ -9,7 +9,7 @@ Interface IAnimal
 
 This is **basic** interface of all animal.
 
-###### **Namespace**: [CatLibrary](CatLibrary)
+###### **Namespace**: [CatLibrary](CatLibrary.html)
 
 ###### **Assembly**: cs.temp.dll.dll
 

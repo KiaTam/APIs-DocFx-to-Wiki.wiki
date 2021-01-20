@@ -1,6 +1,6 @@
 ﻿   Interface ICat          
 
-Toggle navigation [![](../logo.svg)](../index) 
+Toggle navigation [![](../logo.svg)](../index.html) 
 
 [Show / Hide Table of Contents](#sidetoggle)
 
@@ -11,11 +11,11 @@ Cat's interface
 
 ##### Inherited Members
 
-[IAnimal.Name](CatLibrary.IAnimal#CatLibrary_IAnimal_Name)
+[IAnimal.Name](CatLibrary.IAnimal.html#CatLibrary_IAnimal_Name)
 
-[IAnimal.Item\[Int32\]](CatLibrary.IAnimal#CatLibrary_IAnimal_Item_System_Int32_)
+[IAnimal.Item\[Int32\]](CatLibrary.IAnimal.html#CatLibrary_IAnimal_Item_System_Int32_)
 
-[IAnimal.Eat()](CatLibrary.IAnimal#CatLibrary_IAnimal_Eat)
+[IAnimal.Eat()](CatLibrary.IAnimal.html#CatLibrary_IAnimal_Eat)
 
 [IAnimal.Eat<Tool>(Tool)](CatLibrary.IAnimal.html#CatLibrary_IAnimal_Eat__1___0_)
 

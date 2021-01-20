@@ -1,6 +1,6 @@
 ﻿   Namespace DotnetNew          
 
-Toggle navigation [![](../logo.svg)](../index) 
+Toggle navigation [![](../logo.svg)](../index.html) 
 
 [Show / Hide Table of Contents](#sidetoggle)
 
@@ -9,7 +9,7 @@ Namespace DotnetNew
 
 ### Classes
 
-#### [Class1](DotnetNew.Class1)
+#### [Class1](DotnetNew.Class1.html)
 
 ##### In This Article
 

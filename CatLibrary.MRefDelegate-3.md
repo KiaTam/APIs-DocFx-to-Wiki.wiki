@@ -1,6 +1,6 @@
 ﻿   Delegate MRefDelegate<K, T, L>          
 
-Toggle navigation [![](../logo.svg)](../index) 
+Toggle navigation [![](../logo.svg)](../index.html) 
 
 [Show / Hide Table of Contents](#sidetoggle)
 
@@ -9,7 +9,7 @@ Delegate MRefDelegate<K, T, L>
 
 Generic delegate with many constrains.
 
-###### **Namespace**: [CatLibrary](CatLibrary)
+###### **Namespace**: [CatLibrary](CatLibrary.html)
 
 ###### **Assembly**: cs.temp.dll.dll
 

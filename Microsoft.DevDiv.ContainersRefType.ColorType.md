@@ -1,6 +1,6 @@
 ﻿   Enum ContainersRefType.ColorType          
 
-Toggle navigation [![](../logo.svg)](../index) 
+Toggle navigation [![](../logo.svg)](../index.html) 
 
 [Show / Hide Table of Contents](#sidetoggle)
 
@@ -9,7 +9,7 @@ Enum ContainersRefType.ColorType
 
 Enumeration ColorType
 
-###### **Namespace**: [Microsoft.DevDiv](Microsoft.DevDiv)
+###### **Namespace**: [Microsoft.DevDiv](Microsoft.DevDiv.html)
 
 ###### **Assembly**: cs.temp.dll.dll
 

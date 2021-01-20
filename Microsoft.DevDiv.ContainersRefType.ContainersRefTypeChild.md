@@ -1,6 +1,6 @@
 ﻿   Class ContainersRefType.ContainersRefTypeChild          
 
-Toggle navigation [![](../logo.svg)](../index) 
+Toggle navigation [![](../logo.svg)](../index.html) 
 
 [Show / Hide Table of Contents](#sidetoggle)
 
@@ -29,7 +29,7 @@ System.Object.ToString()
 
 System.Object.ReferenceEquals(System.Object, System.Object)
 
-###### **Namespace**: [Microsoft.DevDiv](Microsoft.DevDiv)
+###### **Namespace**: [Microsoft.DevDiv](Microsoft.DevDiv.html)
 
 ###### **Assembly**: cs.temp.dll.dll
 

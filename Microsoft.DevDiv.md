@@ -1,6 +1,6 @@
 ﻿   Namespace Microsoft.DevDiv          
 
-Toggle navigation [![](../logo.svg)](../index) 
+Toggle navigation [![](../logo.svg)](../index.html) 
 
 [Show / Hide Table of Contents](#sidetoggle)
 
@@ -9,13 +9,13 @@ Namespace Microsoft.DevDiv
 
 ### Classes
 
-#### [ContainersRefType.ContainersRefTypeChild](Microsoft.DevDiv.ContainersRefType.ContainersRefTypeChild)
+#### [ContainersRefType.ContainersRefTypeChild](Microsoft.DevDiv.ContainersRefType.ContainersRefTypeChild.html)
 
-#### [ExplicitLayoutClass](Microsoft.DevDiv.ExplicitLayoutClass)
+#### [ExplicitLayoutClass](Microsoft.DevDiv.ExplicitLayoutClass.html)
 
 ### Structs
 
-#### [ContainersRefType](Microsoft.DevDiv.ContainersRefType)
+#### [ContainersRefType](Microsoft.DevDiv.ContainersRefType.html)
 
 Struct ContainersRefType
 

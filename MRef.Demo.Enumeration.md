@@ -1,6 +1,6 @@
 ﻿   Namespace MRef.Demo.Enumeration          
 
-Toggle navigation [![](../logo.svg)](../index) 
+Toggle navigation [![](../logo.svg)](../index.html) 
 
 [Show / Hide Table of Contents](#sidetoggle)
 
@@ -9,7 +9,7 @@ Namespace MRef.Demo.Enumeration
 
 ### Enums
 
-#### [ColorType](MRef.Demo.Enumeration.ColorType)
+#### [ColorType](MRef.Demo.Enumeration.ColorType.html)
 
 Enumeration ColorType
 

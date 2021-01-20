@@ -1,6 +1,6 @@
 ﻿   Class ICatExtension          
 
-Toggle navigation [![](../logo.svg)](../index) 
+Toggle navigation [![](../logo.svg)](../index.html) 
 
 [Show / Hide Table of Contents](#sidetoggle)
 
@@ -35,7 +35,7 @@ System.Object.ToString()
 
 System.Object.ReferenceEquals(System.Object, System.Object)
 
-###### **Namespace**: [CatLibrary](CatLibrary)
+###### **Namespace**: [CatLibrary](CatLibrary.html)
 
 ###### **Assembly**: cs.temp.dll.dll
 
@@ -57,7 +57,7 @@ Extension method to let cat play
 
 | Type | Name | Description |
 | --- | --- | --- |
-| [ICat](CatLibrary.ICat) | icat | 
+| [ICat](CatLibrary.ICat.html) | icat | 
 Cat
 
  |
@@ -79,7 +79,7 @@ Extension method hint that how long the cat can sleep.
 
 | Type | Name | Description |
 | --- | --- | --- |
-| [ICat](CatLibrary.ICat) | icat | 
+| [ICat](CatLibrary.ICat.html) | icat | 
 The type will be extended.
 
  |
