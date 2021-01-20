@@ -1,6 +1,6 @@
 ﻿   Namespace MRef.Demo.Enumeration          
 
-Toggle navigation [![](../logo.svg)](../index.html) 
+Toggle navigation [![](../logo.svg)](../index) 
 
 [Show / Hide Table of Contents](#sidetoggle)
 

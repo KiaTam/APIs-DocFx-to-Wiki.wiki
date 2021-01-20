@@ -1,6 +1,6 @@
 ﻿   Class ICatExtension          
 
-Toggle navigation [![](../logo.svg)](../index.html) 
+Toggle navigation [![](../logo.svg)](../index) 
 
 [Show / Hide Table of Contents](#sidetoggle)
 
