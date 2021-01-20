@@ -1,13 +1,39 @@
-﻿   Delegate MRefDelegate<K, T, L>          
+﻿   Class ICatExtension          
 
 Toggle navigation [![](../logo.svg)](../index.html) 
 
 [Show / Hide Table of Contents](#sidetoggle)
 
-Delegate MRefDelegate<K, T, L>
-==============================
+Class ICatExtension
+===================
 
-Generic delegate with many constrains.
+It's the class that contains ICat interface's extension method.
+
+This class must be **public** and **static**.
+
+Also it shouldn't be a geneic class
+
+##### Inheritance
+
+System.Object
+
+ICatExtension
+
+##### Inherited Members
+
+System.Object.Equals(System.Object)
+
+System.Object.Equals(System.Object, System.Object)
+
+System.Object.GetHashCode()
+
+System.Object.GetType()
+
+System.Object.MemberwiseClone()
+
+System.Object.ToString()
+
+System.Object.ReferenceEquals(System.Object, System.Object)
 
 ###### **Namespace**: [CatLibrary](CatLibrary.html)
 
@@ -15,44 +41,51 @@ Generic delegate with many constrains.
 
 ##### Syntax
 
-    public delegate void MRefDelegate<K, T, L>(K k, T t, L l)
-        where K : class, IComparable where T : struct where L : Tom, IEnumerable<long>;
+    public static class ICatExtension
+
+### Methods
+
+#### Play(ICat, String)
+
+Extension method to let cat play
+
+##### Declaration
+
+    public static void Play(this ICat icat, string toy)
 
 ##### Parameters
 
 | Type | Name | Description |
 | --- | --- | --- |
-| K | k | 
-Type K.
+| [ICat](CatLibrary.ICat.html) | icat | 
+Cat
 
  |
-| T | t | 
+| System.String | toy | 
 
-Type T.
-
- |
-| L | l | 
-
-Type L.
+Something to play
 
  |
 
-##### Type Parameters
+#### Sleep(ICat, Int64)
 
-| Name | Description |
-| --- | --- |
-| K | 
-Generic K.
+Extension method hint that how long the cat can sleep.
+
+##### Declaration
+
+    public static void Sleep(this ICat icat, long hours)
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| [ICat](CatLibrary.ICat.html) | icat | 
+The type will be extended.
 
  |
-| T | 
+| System.Int64 | hours | 
 
-Generic T.
-
- |
-| L | 
-
-Generic L.
+The length of sleep.
 
  |
 

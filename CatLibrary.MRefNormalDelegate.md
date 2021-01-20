@@ -1,13 +1,39 @@
-﻿   Delegate MRefNormalDelegate          
+﻿   Class ICatExtension          
 
 Toggle navigation [![](../logo.svg)](../index.html) 
 
 [Show / Hide Table of Contents](#sidetoggle)
 
-Delegate MRefNormalDelegate
-===========================
+Class ICatExtension
+===================
 
-Delegate in the namespace
+It's the class that contains ICat interface's extension method.
+
+This class must be **public** and **static**.
+
+Also it shouldn't be a geneic class
+
+##### Inheritance
+
+System.Object
+
+ICatExtension
+
+##### Inherited Members
+
+System.Object.Equals(System.Object)
+
+System.Object.Equals(System.Object, System.Object)
+
+System.Object.GetHashCode()
+
+System.Object.GetType()
+
+System.Object.MemberwiseClone()
+
+System.Object.ToString()
+
+System.Object.ReferenceEquals(System.Object, System.Object)
 
 ###### **Namespace**: [CatLibrary](CatLibrary.html)
 
@@ -15,19 +41,51 @@ Delegate in the namespace
 
 ##### Syntax
 
-    public delegate void MRefNormalDelegate(List<string> pics, out string name);
+    public static class ICatExtension
+
+### Methods
+
+#### Play(ICat, String)
+
+Extension method to let cat play
+
+##### Declaration
+
+    public static void Play(this ICat icat, string toy)
 
 ##### Parameters
 
 | Type | Name | Description |
 | --- | --- | --- |
-| List<System.String\> | pics | 
-a name list of pictures.
+| [ICat](CatLibrary.ICat.html) | icat | 
+Cat
 
  |
-| System.String | name | 
+| System.String | toy | 
 
-give out the needed name.
+Something to play
+
+ |
+
+#### Sleep(ICat, Int64)
+
+Extension method hint that how long the cat can sleep.
+
+##### Declaration
+
+    public static void Sleep(this ICat icat, long hours)
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| [ICat](CatLibrary.ICat.html) | icat | 
+The type will be extended.
+
+ |
+| System.Int64 | hours | 
+
+The length of sleep.
 
  |
 

@@ -1,31 +1,25 @@
-﻿   Class ExplicitLayoutClass          
+﻿   Struct ContainersRefType          
 
 Toggle navigation [![](../logo.svg)](../index.html) 
 
 [Show / Hide Table of Contents](#sidetoggle)
 
-Class ExplicitLayoutClass
-=========================
+Struct ContainersRefType
+========================
 
-##### Inheritance
-
-System.Object
-
-ExplicitLayoutClass
+Struct ContainersRefType
 
 ##### Inherited Members
 
-System.Object.Equals(System.Object)
+System.ValueType.Equals(System.Object)
+
+System.ValueType.GetHashCode()
+
+System.ValueType.ToString()
 
 System.Object.Equals(System.Object, System.Object)
 
-System.Object.GetHashCode()
-
 System.Object.GetType()
-
-System.Object.MemberwiseClone()
-
-System.Object.ToString()
 
 System.Object.ReferenceEquals(System.Object, System.Object)
 
@@ -35,7 +29,75 @@ System.Object.ReferenceEquals(System.Object, System.Object)
 
 ##### Syntax
 
-    public class ExplicitLayoutClass
+    public struct ContainersRefType
+
+### Fields
+
+#### ColorCount
+
+ColorCount
+
+##### Declaration
+
+    public long ColorCount
+
+##### Field Value
+
+| Type | Description |
+| --- | --- |
+| System.Int64 |  |
+
+### Properties
+
+#### GetColorCount
+
+GetColorCount
+
+##### Declaration
+
+    public long GetColorCount { get; }
+
+##### Property Value
+
+| Type | Description |
+| --- | --- |
+| System.Int64 |  |
+
+### Methods
+
+#### ContainersRefTypeNonRefMethod(Object\[\])
+
+ContainersRefTypeNonRefMethod array
+
+##### Declaration
+
+    public static int ContainersRefTypeNonRefMethod(params object[] parmsArray)
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| System.Object\[\] | parmsArray |  |
+
+##### Returns
+
+| Type | Description |
+| --- | --- |
+| System.Int32 |  |
+
+### Events
+
+#### ContainersRefTypeEventHandler
+
+##### Declaration
+
+    public event EventHandler ContainersRefTypeEventHandler
+
+##### Event Type
+
+| Type | Description |
+| --- | --- |
+| System.EventHandler |  |
 
 ##### In This Article
 
