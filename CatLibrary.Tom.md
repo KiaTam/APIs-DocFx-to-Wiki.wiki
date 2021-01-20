@@ -15,7 +15,7 @@ System.Object
 
 Tom
 
-[TomFromBaseClass](CatLibrary.TomFromBaseClass.html)
+[TomFromBaseClass](CatLibrary.TomFromBaseClass)
 
 ##### Inherited Members
 
@@ -33,7 +33,7 @@ System.Object.ToString()
 
 System.Object.ReferenceEquals(System.Object, System.Object)
 
-###### **Namespace**: [CatLibrary](CatLibrary.html)
+###### **Namespace**: [CatLibrary](CatLibrary)
 
 ###### **Assembly**: cs.temp.dll.dll
 
@@ -55,11 +55,11 @@ This is a Tom Method with complex type as return
 
 | Type | Name | Description |
 | --- | --- | --- |
-| [Complex](CatLibrary.Complex-2.html)<[TomFromBaseClass](CatLibrary.TomFromBaseClass.html), [TomFromBaseClass](CatLibrary.TomFromBaseClass.html)\> | a | 
+| [Complex](CatLibrary.Complex-2)<[TomFromBaseClass](CatLibrary.TomFromBaseClass), [TomFromBaseClass](CatLibrary.TomFromBaseClass)\> | a | 
 A complex input
 
  |
-| System.Tuple<System.String, [Tom](CatLibrary.Tom.html)\> | b | 
+| System.Tuple<System.String, [Tom](CatLibrary.Tom)\> | b | 
 
 Another complex input
 
@@ -69,8 +69,8 @@ Another complex input
 
 | Type | Description |
 | --- | --- |
-| [Complex](CatLibrary.Complex-2.html)<System.String, [TomFromBaseClass](CatLibrary.TomFromBaseClass.html)\> | 
-Complex [TomFromBaseClass](CatLibrary.TomFromBaseClass.html)
+| [Complex](CatLibrary.Complex-2)<System.String, [TomFromBaseClass](CatLibrary.TomFromBaseClass)\> | 
+Complex [TomFromBaseClass](CatLibrary.TomFromBaseClass)
 
  |
 
@@ -87,7 +87,7 @@ This is not implemented
 This is the exception to be thrown when implemented
 
  |
-| [CatException](CatLibrary.CatException-1.html)<T> | 
+| [CatException](CatLibrary.CatException-1)<T> | 
 
 This is the exception in current documentation
 

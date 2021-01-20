@@ -1,13 +1,13 @@
 ﻿   Interface ContainersRefType.ContainersRefTypeChildInterface          
 
-Toggle navigation [![](../logo.svg)](../index.html) 
+Toggle navigation [![](../logo.svg)](../index) 
 
 [Show / Hide Table of Contents](#sidetoggle)
 
 Interface ContainersRefType.ContainersRefTypeChildInterface
 ===========================================================
 
-###### **Namespace**: [Microsoft.DevDiv](Microsoft.DevDiv.html)
+###### **Namespace**: [Microsoft.DevDiv](Microsoft.DevDiv)
 
 ###### **Assembly**: cs.temp.dll.dll
 

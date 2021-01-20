@@ -11,17 +11,17 @@ Cat's interface
 
 ##### Inherited Members
 
-[IAnimal.Name](CatLibrary.IAnimal.html#CatLibrary_IAnimal_Name)
+[IAnimal.Name](CatLibrary.IAnimal#CatLibrary_IAnimal_Name)
 
-[IAnimal.Item\[Int32\]](CatLibrary.IAnimal.html#CatLibrary_IAnimal_Item_System_Int32_)
+[IAnimal.Item\[Int32\]](CatLibrary.IAnimal#CatLibrary_IAnimal_Item_System_Int32_)
 
-[IAnimal.Eat()](CatLibrary.IAnimal.html#CatLibrary_IAnimal_Eat)
+[IAnimal.Eat()](CatLibrary.IAnimal#CatLibrary_IAnimal_Eat)
 
-[IAnimal.Eat<Tool>(Tool)](CatLibrary.IAnimal.html#CatLibrary_IAnimal_Eat__1___0_)
+[IAnimal.Eat<Tool>(Tool)](CatLibrary.IAnimal#CatLibrary_IAnimal_Eat__1___0_)
 
-[IAnimal.Eat(String)](CatLibrary.IAnimal.html#CatLibrary_IAnimal_Eat_System_String_)
+[IAnimal.Eat(String)](CatLibrary.IAnimal#CatLibrary_IAnimal_Eat_System_String_)
 
-###### **Namespace**: [CatLibrary](CatLibrary.html)
+###### **Namespace**: [CatLibrary](CatLibrary)
 
 ###### **Assembly**: cs.temp.dll.dll
 

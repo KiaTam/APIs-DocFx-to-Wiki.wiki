@@ -9,7 +9,7 @@ Namespace DotnetNew
 
 ### Classes
 
-#### [Class1](DotnetNew.Class1.html)
+#### [Class1](DotnetNew.Class1)
 
 ##### In This Article
 

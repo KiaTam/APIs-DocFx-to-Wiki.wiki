@@ -31,7 +31,7 @@ Enumeration ColorType
 
 ### Delegates
 
-#### [ContainersRefType.ContainersRefTypeDelegate](Microsoft.DevDiv.ContainersRefType.ContainersRefTypeDelegate.html)
+#### [ContainersRefType.ContainersRefTypeDelegate](Microsoft.DevDiv.ContainersRefType.ContainersRefTypeDelegate)
 
 Delegate ContainersRefTypeDelegate
 

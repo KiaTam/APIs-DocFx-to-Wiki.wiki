@@ -1,6 +1,6 @@
 ﻿   Delegate ContainersRefType.ContainersRefTypeDelegate          
 
-Toggle navigation [![](../logo.svg)](../index.html) 
+Toggle navigation [![](../logo.svg)](../index) 
 
 [Show / Hide Table of Contents](#sidetoggle)
 
@@ -9,7 +9,7 @@ Delegate ContainersRefType.ContainersRefTypeDelegate
 
 Delegate ContainersRefTypeDelegate
 
-###### **Namespace**: [Microsoft.DevDiv](Microsoft.DevDiv.html)
+###### **Namespace**: [Microsoft.DevDiv](Microsoft.DevDiv)
 
 ###### **Assembly**: cs.temp.dll.dll
 

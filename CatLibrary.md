@@ -55,11 +55,11 @@ Cat's interface
 
 Fake delegate
 
-#### [MRefDelegate<K, T, L>](CatLibrary.MRefDelegate-3.html)
+#### [MRefDelegate<K, T, L>](CatLibrary.MRefDelegate-3)
 
 Generic delegate with many constrains.
 
-#### [MRefNormalDelegate](CatLibrary.MRefNormalDelegate.html)
+#### [MRefNormalDelegate](CatLibrary.MRefNormalDelegate)
 
 Delegate in the namespace
 

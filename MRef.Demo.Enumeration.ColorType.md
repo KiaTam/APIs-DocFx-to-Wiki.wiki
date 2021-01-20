@@ -1,6 +1,6 @@
 ﻿   Enum ColorType          
 
-Toggle navigation [![](../logo.svg)](../index.html) 
+Toggle navigation [![](../logo.svg)](../index) 
 
 [Show / Hide Table of Contents](#sidetoggle)
 
@@ -9,7 +9,7 @@ Enum ColorType
 
 Enumeration ColorType
 
-###### **Namespace**: [MRef.Demo.Enumeration](MRef.Demo.Enumeration.html)
+###### **Namespace**: [MRef.Demo.Enumeration](MRef.Demo.Enumeration)
 
 ###### **Assembly**: cs.temp.dll.dll
 
