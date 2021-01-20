@@ -9,7 +9,7 @@ Namespace MRef.Demo.Enumeration
 
 ### Enums
 
-#### [ColorType](MRef.Demo.Enumeration.ColorType.html)
+#### [ColorType](MRef.Demo.Enumeration.ColorType)
 
 Enumeration ColorType
 

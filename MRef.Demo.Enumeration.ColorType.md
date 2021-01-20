@@ -9,7 +9,7 @@ Enum ColorType
 
 Enumeration ColorType
 
-###### **Namespace**: [MRef.Demo.Enumeration](MRef.Demo.Enumeration.html)
+###### **Namespace**: [MRef.Demo.Enumeration](MRef.Demo.Enumeration)
 
 ###### **Assembly**: cs.temp.dll.dll
 

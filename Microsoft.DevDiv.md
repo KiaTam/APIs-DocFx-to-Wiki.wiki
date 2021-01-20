@@ -9,13 +9,13 @@ Namespace Microsoft.DevDiv
 
 ### Classes
 
-#### [ContainersRefType.ContainersRefTypeChild](Microsoft.DevDiv.ContainersRefType.ContainersRefTypeChild.html)
+#### [ContainersRefType.ContainersRefTypeChild](Microsoft.DevDiv.ContainersRefType.ContainersRefTypeChild)
 
-#### [ExplicitLayoutClass](Microsoft.DevDiv.ExplicitLayoutClass.html)
+#### [ExplicitLayoutClass](Microsoft.DevDiv.ExplicitLayoutClass)
 
 ### Structs
 
-#### [ContainersRefType](Microsoft.DevDiv.ContainersRefType.html)
+#### [ContainersRefType](Microsoft.DevDiv.ContainersRefType)
 
 Struct ContainersRefType
 

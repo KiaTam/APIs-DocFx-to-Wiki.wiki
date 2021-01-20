@@ -13,13 +13,13 @@ _TomFromBaseClass_ inherits from @
 
 System.Object
 
-[Tom](CatLibrary.Tom.html)
+[Tom](CatLibrary.Tom)
 
 TomFromBaseClass
 
 ##### Inherited Members
 
-[Tom.TomMethod(Complex<TomFromBaseClass, TomFromBaseClass>, Tuple<String, Tom>)](CatLibrary.Tom.html#CatLibrary_Tom_TomMethod_CatLibrary_Complex_CatLibrary_TomFromBaseClass_CatLibrary_TomFromBaseClass__System_Tuple_System_String_CatLibrary_Tom__)
+[Tom.TomMethod(Complex<TomFromBaseClass, TomFromBaseClass>, Tuple<String, Tom>)](CatLibrary.Tom#CatLibrary_Tom_TomMethod_CatLibrary_Complex_CatLibrary_TomFromBaseClass_CatLibrary_TomFromBaseClass__System_Tuple_System_String_CatLibrary_Tom__)
 
 System.Object.Equals(System.Object)
 
@@ -35,7 +35,7 @@ System.Object.ToString()
 
 System.Object.ReferenceEquals(System.Object, System.Object)
 
-###### **Namespace**: [CatLibrary](CatLibrary.html)
+###### **Namespace**: [CatLibrary](CatLibrary)
 
 ###### **Assembly**: cs.temp.dll.dll
 

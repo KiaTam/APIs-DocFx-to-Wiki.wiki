@@ -15,7 +15,7 @@ System.Object
 
 Tom
 
-[TomFromBaseClass](CatLibrary.TomFromBaseClass.html)
+[TomFromBaseClass](CatLibrary.TomFromBaseClass)
 
 ##### Inherited Members
 
@@ -33,7 +33,7 @@ System.Object.ToString()
 
 System.Object.ReferenceEquals(System.Object, System.Object)
 
-###### **Namespace**: [CatLibrary](CatLibrary.html)
+###### **Namespace**: [CatLibrary](CatLibrary)
 
 ###### **Assembly**: cs.temp.dll.dll
 
@@ -55,7 +55,7 @@ This is a Tom Method with complex type as return
 
 | Type | Name | Description |
 | --- | --- | --- |
-| [Complex](CatLibrary.Complex-2.html)<[TomFromBaseClass](CatLibrary.TomFromBaseClass.html), [TomFromBaseClass](CatLibrary.TomFromBaseClass.html)\> | a | 
+| [Complex](CatLibrary.Complex-2)<[TomFromBaseClass](CatLibrary.TomFromBaseClass.html), [TomFromBaseClass](CatLibrary.TomFromBaseClass.html)\> | a | 
 A complex input
 
  |

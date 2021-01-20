@@ -9,7 +9,7 @@ Namespace CatLibrary
 
 ### Classes
 
-#### [Cat<T, K>](CatLibrary.Cat-2.html)
+#### [Cat<T, K>](CatLibrary.Cat-2)
 
 Here's main class of this _Demo_.
 
@@ -17,9 +17,9 @@ You can see mostly type of article within this class and you for more detail, pl
 
 this class is a template class. It has two Generic parameter. they are: `T` and `K`.
 
-The extension method of this class can refer to [ICatExtension](CatLibrary.ICatExtension.html) class
+The extension method of this class can refer to [ICatExtension](CatLibrary.ICatExtension) class
 
-#### [CatException<T>](CatLibrary.CatException-1.html)
+#### [CatException<T>](CatLibrary.CatException-1)
 
 #### [Complex<T, J>](CatLibrary.Complex-2.html)
 

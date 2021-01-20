@@ -59,7 +59,7 @@ System.Object.MemberwiseClone()
 
 System.Object.ReferenceEquals(System.Object, System.Object)
 
-###### **Namespace**: [CatLibrary](CatLibrary.html)
+###### **Namespace**: [CatLibrary](CatLibrary)
 
 ###### **Assembly**: cs.temp.dll.dll
 

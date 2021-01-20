@@ -7,7 +7,7 @@ Toggle navigation [![](../logo.svg)](../index)
 Interface ContainersRefType.ContainersRefTypeChildInterface
 ===========================================================
 
-###### **Namespace**: [Microsoft.DevDiv](Microsoft.DevDiv.html)
+###### **Namespace**: [Microsoft.DevDiv](Microsoft.DevDiv)
 
 ###### **Assembly**: cs.temp.dll.dll
 

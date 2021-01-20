@@ -9,7 +9,7 @@ Interface IAnimal
 
 This is **basic** interface of all animal.
 
-###### **Namespace**: [CatLibrary](CatLibrary.html)
+###### **Namespace**: [CatLibrary](CatLibrary)
 
 ###### **Assembly**: cs.temp.dll.dll
 

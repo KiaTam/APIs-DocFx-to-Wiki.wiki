@@ -9,7 +9,7 @@ Delegate MRefNormalDelegate
 
 Delegate in the namespace
 
-###### **Namespace**: [CatLibrary](CatLibrary.html)
+###### **Namespace**: [CatLibrary](CatLibrary)
 
 ###### **Assembly**: cs.temp.dll.dll
 

@@ -35,7 +35,7 @@ System.Object.ToString()
 
 System.Object.ReferenceEquals(System.Object, System.Object)
 
-###### **Namespace**: [CatLibrary](CatLibrary.html)
+###### **Namespace**: [CatLibrary](CatLibrary)
 
 ###### **Assembly**: cs.temp.dll.dll
 
@@ -57,7 +57,7 @@ Extension method to let cat play
 
 | Type | Name | Description |
 | --- | --- | --- |
-| [ICat](CatLibrary.ICat.html) | icat | 
+| [ICat](CatLibrary.ICat) | icat | 
 Cat
 
  |
@@ -79,7 +79,7 @@ Extension method hint that how long the cat can sleep.
 
 | Type | Name | Description |
 | --- | --- | --- |
-| [ICat](CatLibrary.ICat.html) | icat | 
+| [ICat](CatLibrary.ICat) | icat | 
 The type will be extended.
 
  |

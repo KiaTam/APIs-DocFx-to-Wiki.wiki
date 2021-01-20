@@ -9,7 +9,7 @@ Delegate FakeDelegate<T>
 
 Fake delegate
 
-###### **Namespace**: [CatLibrary](CatLibrary.html)
+###### **Namespace**: [CatLibrary](CatLibrary)
 
 ###### **Assembly**: cs.temp.dll.dll
 

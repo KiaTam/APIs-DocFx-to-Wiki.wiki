@@ -29,7 +29,7 @@ System.Object.ToString()
 
 System.Object.ReferenceEquals(System.Object, System.Object)
 
-###### **Namespace**: [DotnetNew](DotnetNew.html)
+###### **Namespace**: [DotnetNew](DotnetNew)
 
 ###### **Assembly**: cs.temp.dll.dll
 

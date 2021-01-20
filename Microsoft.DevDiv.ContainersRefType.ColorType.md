@@ -9,7 +9,7 @@ Enum ContainersRefType.ColorType
 
 Enumeration ColorType
 
-###### **Namespace**: [Microsoft.DevDiv](Microsoft.DevDiv.html)
+###### **Namespace**: [Microsoft.DevDiv](Microsoft.DevDiv)
 
 ###### **Assembly**: cs.temp.dll.dll
 

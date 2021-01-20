@@ -9,7 +9,7 @@ Delegate MRefDelegate<K, T, L>
 
 Generic delegate with many constrains.
 
-###### **Namespace**: [CatLibrary](CatLibrary.html)
+###### **Namespace**: [CatLibrary](CatLibrary)
 
 ###### **Assembly**: cs.temp.dll.dll
 

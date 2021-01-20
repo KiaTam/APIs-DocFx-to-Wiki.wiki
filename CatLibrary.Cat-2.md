@@ -13,7 +13,7 @@ You can see mostly type of article within this class and you for more detail, pl
 
 this class is a template class. It has two Generic parameter. they are: `T` and `K`.
 
-The extension method of this class can refer to [ICatExtension](CatLibrary.ICatExtension.html) class
+The extension method of this class can refer to [ICatExtension](CatLibrary.ICatExtension) class
 
 ##### Inheritance
 
@@ -23,9 +23,9 @@ Cat<T, K>
 
 ##### Implements
 
-[ICat](CatLibrary.ICat.html)
+[ICat](CatLibrary.ICat)
 
-[IAnimal](CatLibrary.IAnimal.html)
+[IAnimal](CatLibrary.IAnimal)
 
 ##### Inherited Members
 
