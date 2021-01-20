@@ -2,7 +2,7 @@
 
 Toggle navigation [![](../logo.svg)](../index) 
 
-[Show / Hide Table of Contents](#sidetoggle)
+[](#sidetoggle)
 
 Struct ContainersRefType
 ========================
