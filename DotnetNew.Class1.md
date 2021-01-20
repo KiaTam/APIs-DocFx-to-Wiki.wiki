@@ -1,15 +1,41 @@
-﻿   Namespace DotnetNew          
+﻿   Class Class1          
 
 Toggle navigation [![](../logo.svg)](../index.html) 
 
 [Show / Hide Table of Contents](#sidetoggle)
 
-Namespace DotnetNew
-===================
+Class Class1
+============
 
-### Classes
+##### Inheritance
 
-#### [Class1](DotnetNew.Class1.html)
+System.Object
+
+Class1
+
+##### Inherited Members
+
+System.Object.Equals(System.Object)
+
+System.Object.Equals(System.Object, System.Object)
+
+System.Object.GetHashCode()
+
+System.Object.GetType()
+
+System.Object.MemberwiseClone()
+
+System.Object.ToString()
+
+System.Object.ReferenceEquals(System.Object, System.Object)
+
+###### **Namespace**: [DotnetNew](DotnetNew.html)
+
+###### **Assembly**: cs.temp.dll.dll
+
+##### Syntax
+
+    public class Class1
 
 ##### In This Article
 

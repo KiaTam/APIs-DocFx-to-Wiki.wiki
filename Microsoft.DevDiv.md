@@ -1,6 +1,6 @@
 ﻿   Namespace Microsoft.DevDiv          
 
-Toggle navigation [![](../logo.svg)](../index.html) 
+Toggle navigation [![](../logo.svg)](../index) 
 
 [Show / Hide Table of Contents](#sidetoggle)
 
@@ -9,23 +9,23 @@ Namespace Microsoft.DevDiv
 
 ### Classes
 
-#### [ContainersRefType.ContainersRefTypeChild](Microsoft.DevDiv.ContainersRefType.ContainersRefTypeChild.html)
+#### [ContainersRefType.ContainersRefTypeChild](Microsoft.DevDiv.ContainersRefType.ContainersRefTypeChild)
 
-#### [ExplicitLayoutClass](Microsoft.DevDiv.ExplicitLayoutClass.html)
+#### [ExplicitLayoutClass](Microsoft.DevDiv.ExplicitLayoutClass)
 
 ### Structs
 
-#### [ContainersRefType](Microsoft.DevDiv.ContainersRefType.html)
+#### [ContainersRefType](Microsoft.DevDiv.ContainersRefType)
 
 Struct ContainersRefType
 
 ### Interfaces
 
-#### [ContainersRefType.ContainersRefTypeChildInterface](Microsoft.DevDiv.ContainersRefType.ContainersRefTypeChildInterface.html)
+#### [ContainersRefType.ContainersRefTypeChildInterface](Microsoft.DevDiv.ContainersRefType.ContainersRefTypeChildInterface)
 
 ### Enums
 
-#### [ContainersRefType.ColorType](Microsoft.DevDiv.ContainersRefType.ColorType.html)
+#### [ContainersRefType.ColorType](Microsoft.DevDiv.ContainersRefType.ColorType)
 
 Enumeration ColorType
 

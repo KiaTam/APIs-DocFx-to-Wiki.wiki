@@ -1,17 +1,48 @@
-﻿   Namespace MRef.Demo.Enumeration          
+﻿   Enum ColorType          
 
 Toggle navigation [![](../logo.svg)](../index.html) 
 
 [Show / Hide Table of Contents](#sidetoggle)
 
-Namespace MRef.Demo.Enumeration
-===============================
-
-### Enums
-
-#### [ColorType](MRef.Demo.Enumeration.ColorType.html)
+Enum ColorType
+==============
 
 Enumeration ColorType
+
+###### **Namespace**: [MRef.Demo.Enumeration](MRef.Demo.Enumeration.html)
+
+###### **Assembly**: cs.temp.dll.dll
+
+##### Syntax
+
+    public enum ColorType
+
+##### **Remarks**
+
+Red/Blue/Yellow can become all color you want.
+
+### Fields
+
+| Name | Description |
+| --- | --- |
+| Blue | 
+blue like river
+
+ |
+| Red | 
+
+this color is red
+
+ |
+| Yellow | 
+
+yellow comes from desert
+
+ |
+
+##### See Also
+
+System.Object
 
 ##### In This Article
 

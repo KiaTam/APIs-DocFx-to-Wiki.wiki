@@ -1,6 +1,6 @@
 ﻿   Class Cat<T, K>          
 
-Toggle navigation [![](../logo.svg)](../index.html) 
+Toggle navigation [![](../logo.svg)](../index) 
 
 [Show / Hide Table of Contents](#sidetoggle)
 
@@ -13,7 +13,7 @@ You can see mostly type of article within this class and you for more detail, pl
 
 this class is a template class. It has two Generic parameter. they are: `T` and `K`.
 
-The extension method of this class can refer to [ICatExtension](CatLibrary.ICatExtension.html) class
+The extension method of this class can refer to [ICatExtension](CatLibrary.ICatExtension) class
 
 ##### Inheritance
 
@@ -23,9 +23,9 @@ Cat<T, K>
 
 ##### Implements
 
-[ICat](CatLibrary.ICat.html)
+[ICat](CatLibrary.ICat)
 
-[IAnimal](CatLibrary.IAnimal.html)
+[IAnimal](CatLibrary.IAnimal)
 
 ##### Inherited Members
 
@@ -41,7 +41,7 @@ System.Object.ToString()
 
 System.Object.ReferenceEquals(System.Object, System.Object)
 
-###### **Namespace**: [CatLibrary](CatLibrary.html)
+###### **Namespace**: [CatLibrary](CatLibrary)
 
 ###### **Assembly**: cs.temp.dll.dll
 
@@ -371,7 +371,7 @@ Addition operator of this class.
 
 | Type | Name | Description |
 | --- | --- | --- |
-| [Cat](CatLibrary.Cat-2.html)<T, K> | lsr | 
+| [Cat](CatLibrary.Cat-2)<T, K> | lsr | 
 ...
 
  |
@@ -404,7 +404,7 @@ It means this cat can evolve to change to Tom. Tom and Jerry.
 
 | Type | Name | Description |
 | --- | --- | --- |
-| [Cat](CatLibrary.Cat-2.html)<T, K> | src | 
+| [Cat](CatLibrary.Cat-2)<T, K> | src | 
 Instance of this class.
 
  |
@@ -413,7 +413,7 @@ Instance of this class.
 
 | Type | Description |
 | --- | --- |
-| [Tom](CatLibrary.Tom.html) | 
+| [Tom](CatLibrary.Tom) | 
 Advanced class type of cat.
 
  |
@@ -430,7 +430,7 @@ Similar with operaotr +, refer to that topic.
 
 | Type | Name | Description |
 | --- | --- | --- |
-| [Cat](CatLibrary.Cat-2.html)<T, K> | lsr |  |
+| [Cat](CatLibrary.Cat-2)<T, K> | lsr |  |
 | System.Int32 | rsr |  |
 
 ##### Returns
@@ -535,9 +535,9 @@ EII event.
 
 ### Implements
 
-[ICat](CatLibrary.ICat.html)
+[ICat](CatLibrary.ICat)
 
-[IAnimal](CatLibrary.IAnimal.html)
+[IAnimal](CatLibrary.IAnimal)
 
 ##### In This Article
 

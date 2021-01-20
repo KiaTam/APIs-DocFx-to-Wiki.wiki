@@ -1,27 +1,13 @@
-﻿   Struct ContainersRefType          
+﻿   Enum ContainersRefType.ColorType          
 
 Toggle navigation [![](../logo.svg)](../index.html) 
 
 [Show / Hide Table of Contents](#sidetoggle)
 
-Struct ContainersRefType
-========================
+Enum ContainersRefType.ColorType
+================================
 
-Struct ContainersRefType
-
-##### Inherited Members
-
-System.ValueType.Equals(System.Object)
-
-System.ValueType.GetHashCode()
-
-System.ValueType.ToString()
-
-System.Object.Equals(System.Object, System.Object)
-
-System.Object.GetType()
-
-System.Object.ReferenceEquals(System.Object, System.Object)
+Enumeration ColorType
 
 ###### **Namespace**: [Microsoft.DevDiv](Microsoft.DevDiv.html)
 
@@ -29,75 +15,26 @@ System.Object.ReferenceEquals(System.Object, System.Object)
 
 ##### Syntax
 
-    public struct ContainersRefType
+    public enum ColorType
 
 ### Fields
 
-#### ColorCount
-
-ColorCount
-
-##### Declaration
-
-    public long ColorCount
-
-##### Field Value
-
-| Type | Description |
+| Name | Description |
 | --- | --- |
-| System.Int64 |  |
+| Blue | 
+blue
 
-### Properties
+ |
+| Red | 
 
-#### GetColorCount
+red
 
-GetColorCount
+ |
+| Yellow | 
 
-##### Declaration
+yellow
 
-    public long GetColorCount { get; }
-
-##### Property Value
-
-| Type | Description |
-| --- | --- |
-| System.Int64 |  |
-
-### Methods
-
-#### ContainersRefTypeNonRefMethod(Object\[\])
-
-ContainersRefTypeNonRefMethod array
-
-##### Declaration
-
-    public static int ContainersRefTypeNonRefMethod(params object[] parmsArray)
-
-##### Parameters
-
-| Type | Name | Description |
-| --- | --- | --- |
-| System.Object\[\] | parmsArray |  |
-
-##### Returns
-
-| Type | Description |
-| --- | --- |
-| System.Int32 |  |
-
-### Events
-
-#### ContainersRefTypeEventHandler
-
-##### Declaration
-
-    public event EventHandler ContainersRefTypeEventHandler
-
-##### Event Type
-
-| Type | Description |
-| --- | --- |
-| System.EventHandler |  |
+ |
 
 ##### In This Article
 

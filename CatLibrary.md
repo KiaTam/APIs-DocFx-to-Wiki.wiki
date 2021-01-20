@@ -1,6 +1,6 @@
 ﻿   Namespace CatLibrary          
 
-Toggle navigation [![](../logo.svg)](../index.html) 
+Toggle navigation [![](../logo.svg)](../index) 
 
 [Show / Hide Table of Contents](#sidetoggle)
 
@@ -9,7 +9,7 @@ Namespace CatLibrary
 
 ### Classes
 
-#### [Cat<T, K>](CatLibrary.Cat-2.html)
+#### [Cat<T, K>](CatLibrary.Cat-2)
 
 Here's main class of this _Demo_.
 
@@ -17,13 +17,13 @@ You can see mostly type of article within this class and you for more detail, pl
 
 this class is a template class. It has two Generic parameter. they are: `T` and `K`.
 
-The extension method of this class can refer to [ICatExtension](CatLibrary.ICatExtension.html) class
+The extension method of this class can refer to [ICatExtension](CatLibrary.ICatExtension) class
 
-#### [CatException<T>](CatLibrary.CatException-1.html)
+#### [CatException<T>](CatLibrary.CatException-1)
 
-#### [Complex<T, J>](CatLibrary.Complex-2.html)
+#### [Complex<T, J>](CatLibrary.Complex-2)
 
-#### [ICatExtension](CatLibrary.ICatExtension.html)
+#### [ICatExtension](CatLibrary.ICatExtension)
 
 It's the class that contains ICat interface's extension method.
 
@@ -31,27 +31,27 @@ This class must be **public** and **static**.
 
 Also it shouldn't be a geneic class
 
-#### [Tom](CatLibrary.Tom.html)
+#### [Tom](CatLibrary.Tom)
 
 Tom class is only inherit from Object. Not any member inside itself.
 
-#### [TomFromBaseClass](CatLibrary.TomFromBaseClass.html)
+#### [TomFromBaseClass](CatLibrary.TomFromBaseClass)
 
 _TomFromBaseClass_ inherits from @
 
 ### Interfaces
 
-#### [IAnimal](CatLibrary.IAnimal.html)
+#### [IAnimal](CatLibrary.IAnimal)
 
 This is **basic** interface of all animal.
 
-#### [ICat](CatLibrary.ICat.html)
+#### [ICat](CatLibrary.ICat)
 
 Cat's interface
 
 ### Delegates
 
-#### [FakeDelegate<T>](CatLibrary.FakeDelegate-1.html)
+#### [FakeDelegate<T>](CatLibrary.FakeDelegate-1)
 
 Fake delegate
 
