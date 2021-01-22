@@ -22,39 +22,16 @@ Generic delegate with many constrains.
 
 | Type | Name | Description |
 | --- | --- | --- |
-| K | k | 
-Type K.
-
- |
-| T | t | 
-
-Type T.
-
- |
-| L | l | 
-
-Type L.
-
- |
-
-##### Type Parameters
+| K | k |Type K.|
+| T | t |Type T.|
+| L | l |Type L.|##### Type Parameters
 
 | Name | Description |
 | --- | --- |
-| K | 
-Generic K.
-
- |
-| T | 
-
-Generic T.
-
- |
-| L | 
-
-Generic L.
-
- |
+| K |Generic K.|
+| T |Generic T.|
+| L |
+Generic L.|
 
 ##### In This Article
 

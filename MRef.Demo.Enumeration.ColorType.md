@@ -25,20 +25,10 @@ Red/Blue/Yellow can become all color you want.
 
 | Name | Description |
 | --- | --- |
-| Blue | 
-blue like river
-
- |
-| Red | 
-
-this color is red
-
- |
-| Yellow | 
-
-yellow comes from desert
-
- |
+| Blue |blue like river|
+| Red |this color is red|
+| Yellow |
+yellow comes from desert|
 
 ##### See Also
 

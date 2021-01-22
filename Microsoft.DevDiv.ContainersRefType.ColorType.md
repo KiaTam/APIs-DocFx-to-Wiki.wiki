@@ -21,20 +21,10 @@ Enumeration ColorType
 
 | Name | Description |
 | --- | --- |
-| Blue | 
-blue
-
- |
-| Red | 
-
-red
-
- |
-| Yellow | 
-
-yellow
-
- |
+| Blue |blue|
+| Red |red|
+| Yellow |
+yellow|
 
 ##### In This Article
 

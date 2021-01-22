@@ -55,43 +55,18 @@ This is a Tom Method with complex type as return
 
 | Type | Name | Description |
 | --- | --- | --- |
-| [Complex](CatLibrary.Complex-2)<[TomFromBaseClass](CatLibrary.TomFromBaseClass), [TomFromBaseClass](CatLibrary.TomFromBaseClass)\> | a | 
-A complex input
-
- |
-| System.Tuple<System.String, [Tom](CatLibrary.Tom)\> | b | 
-
-Another complex input
-
- |
-
-##### Returns
+| [Complex](CatLibrary.Complex-2)<[TomFromBaseClass](CatLibrary.TomFromBaseClass), [TomFromBaseClass](CatLibrary.TomFromBaseClass)\> | a |A complex input|
+| System.Tuple<System.String, [Tom](CatLibrary.Tom)\> | b |Another complex input|##### Returns
 
 | Type | Description |
 | --- | --- |
-| [Complex](CatLibrary.Complex-2)<System.String, [TomFromBaseClass](CatLibrary.TomFromBaseClass)\> | 
-Complex [TomFromBaseClass](CatLibrary.TomFromBaseClass)
-
- |
-
-##### Exceptions
+| [Complex](CatLibrary.Complex-2)<System.String, [TomFromBaseClass](CatLibrary.TomFromBaseClass)\> |Complex [TomFromBaseClass](CatLibrary.TomFromBaseClass)|##### Exceptions
 
 | Type | Condition |
 | --- | --- |
-| System.NotImplementedException | 
-This is not implemented
-
- |
-| System.ArgumentException | 
-
-This is the exception to be thrown when implemented
-
- |
-| [CatException](CatLibrary.CatException-1)<T> | 
-
-This is the exception in current documentation
-
- |
+| System.NotImplementedException |This is not implemented|
+| System.ArgumentException |This is the exception to be thrown when implemented|
+| [CatException](CatLibrary.CatException-1)<T> |This is the exception in current documentation|
 
 ##### In This Article
 

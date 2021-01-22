@@ -55,17 +55,8 @@ System.Object.ReferenceEquals(System.Object, System.Object)
 
 | Name | Description |
 | --- | --- |
-| T | 
-This type should be class and can new instance.
-
- |
-| K | 
-
-This type is a struct type, class type can't be used for this parameter.
-
- |
-
-##### **Remarks**
+| T |This type should be class and can new instance.|
+| K |This type is a struct type, class type can't be used for this parameter.|##### **Remarks**
 
 Here's all the content you can see in this class.
 
@@ -104,12 +95,7 @@ Constructor with one generic parameter.
 
 | Type | Name | Description |
 | --- | --- | --- |
-| T | ownType | 
-This parameter type defined by class.
-
- |
-
-#### Cat(String, out Int32, String, Boolean)
+| T | ownType |This parameter type defined by class.|#### Cat(String, out Int32, String, Boolean)
 
 It's a complex constructor. The parameter will have some attributes.
 
@@ -121,27 +107,10 @@ It's a complex constructor. The parameter will have some attributes.
 
 | Type | Name | Description |
 | --- | --- | --- |
-| System.String | nickName | 
-it's string type.
-
- |
-| System.Int32 | age | 
-
-It's an out and ref parameter.
-
- |
-| System.String | realName | 
-
-It's an out paramter.
-
- |
-| System.Boolean | isHealthy | 
-
-It's an in parameter.
-
- |
-
-### Fields
+| System.String | nickName |it's string type.|
+| System.Int32 | age |It's an out and ref parameter.|
+| System.String | realName |It's an out paramter.|
+| System.Boolean | isHealthy |It's an in parameter.|### Fields
 
 #### isHealthy
 
@@ -157,9 +126,7 @@ Field with attribute.
 
 | Type | Description |
 | --- | --- |
-| System.Boolean |  |
-
-### Properties
+| System.Boolean |  |### Properties
 
 #### Age
 
@@ -173,9 +140,7 @@ Hint cat's age.
 
 | Type | Description |
 | --- | --- |
-| System.Int32 |  |
-
-#### Item\[String\]
+| System.Int32 |  |#### Item\[String\]
 
 This is index property of Cat. You can see that the visibility is different between `get` and `set` method.
 
@@ -187,21 +152,11 @@ This is index property of Cat. You can see that the visibility is different betw
 
 | Type | Name | Description |
 | --- | --- | --- |
-| System.String | a | 
-Cat's name.
-
- |
-
-##### Property Value
+| System.String | a |Cat's name.|##### Property Value
 
 | Type | Description |
 | --- | --- |
-| System.Int32 | 
-Cat's number.
-
- |
-
-#### Name
+| System.Int32 |Cat's number.|#### Name
 
 EII property.
 
@@ -213,9 +168,7 @@ EII property.
 
 | Type | Description |
 | --- | --- |
-| System.String |  |
-
-### Methods
+| System.String |  |### Methods
 
 #### CalculateFood(DateTime)
 
@@ -229,21 +182,11 @@ It's a method with complex return type.
 
 | Type | Name | Description |
 | --- | --- | --- |
-| System.DateTime | date | 
-Date time to now.
-
- |
-
-##### Returns
+| System.DateTime | date |Date time to now.|##### Returns
 
 | Type | Description |
 | --- | --- |
-| Dictionary<System.String, List<System.Int32\>> | 
-It's a relationship map of different kind food.
-
- |
-
-#### Equals(Object)
+| Dictionary<System.String, List<System.Int32\>> |It's a relationship map of different kind food.|#### Equals(Object)
 
 Override the method of `Object.Equals(object obj).`
 
@@ -255,21 +198,11 @@ Override the method of `Object.Equals(object obj).`
 
 | Type | Name | Description |
 | --- | --- | --- |
-| System.Object | obj | 
-Can pass any class type.
-
- |
-
-##### Returns
+| System.Object | obj |Can pass any class type.|##### Returns
 
 | Type | Description |
 | --- | --- |
-| System.Boolean | 
-The return value tell you whehter the compare operation is successful.
-
- |
-
-##### Overrides
+| System.Boolean |The return value tell you whehter the compare operation is successful.|##### Overrides
 
 System.Object.Equals(System.Object)
 
@@ -285,26 +218,12 @@ It's an `unsafe` method. As you see, `catName` is a **pointer**, so we need to a
 
 | Type | Name | Description |
 | --- | --- | --- |
-| System.Int32\* | catName | 
-Thie represent for cat name length.
-
- |
-| System.Object\[\] | parameters | 
-
-Optional parameters.
-
- |
-
-##### Returns
+| System.Int32\* | catName |Thie represent for cat name length.|
+| System.Object\[\] | parameters |Optional parameters.|##### Returns
 
 | Type | Description |
 | --- | --- |
-| System.Int64 | 
-Return cat tail's length.
-
- |
-
-#### Jump(T, K, ref Boolean)
+| System.Int64 |Return cat tail's length.|#### Jump(T, K, ref Boolean)
 
 This method have attribute above it.
 
@@ -317,31 +236,13 @@ This method have attribute above it.
 
 | Type | Name | Description |
 | --- | --- | --- |
-| T | ownType | 
-Type come from class define.
-
- |
-| K | anotherOwnType | 
-
-Type come from class define.
-
- |
-| System.Boolean | cheat | 
-
-Hint whether this cat has cheat mode.
-
- |
-
-##### Exceptions
+| T | ownType |Type come from class define.|
+| K | anotherOwnType |Type come from class define.|
+| System.Boolean | cheat |Hint whether this cat has cheat mode.|##### Exceptions
 
 | Type | Condition |
 | --- | --- |
-| System.ArgumentException | 
-This is an argument exception
-
- |
-
-### Events
+| System.ArgumentException |This is an argument exception|### Events
 
 #### ownEat
 
@@ -355,9 +256,7 @@ Eat event of this cat
 
 | Type | Description |
 | --- | --- |
-| System.EventHandler |  |
-
-### Operators
+| System.EventHandler |  |### Operators
 
 #### Addition(Cat<T, K>, Int32)
 
@@ -371,26 +270,12 @@ Addition operator of this class.
 
 | Type | Name | Description |
 | --- | --- | --- |
-| [Cat](CatLibrary.Cat-2)<T, K> | lsr | 
-...
-
- |
-| System.Int32 | rsr | 
-
-\~~~
-
- |
-
-##### Returns
+| [Cat](CatLibrary.Cat-2)<T, K> | lsr |...|
+| System.Int32 | rsr |\~~~|##### Returns
 
 | Type | Description |
 | --- | --- |
-| System.Int32 | 
-Result with _int_ type.
-
- |
-
-#### Explicit(Cat<T, K> to Tom)
+| System.Int32 |Result with _int_ type.|#### Explicit(Cat<T, K> to Tom)
 
 Expilicit operator of this class.
 
@@ -404,21 +289,11 @@ It means this cat can evolve to change to Tom. Tom and Jerry.
 
 | Type | Name | Description |
 | --- | --- | --- |
-| [Cat](CatLibrary.Cat-2)<T, K> | src | 
-Instance of this class.
-
- |
-
-##### Returns
+| [Cat](CatLibrary.Cat-2)<T, K> | src |Instance of this class.|##### Returns
 
 | Type | Description |
 | --- | --- |
-| [Tom](CatLibrary.Tom) | 
-Advanced class type of cat.
-
- |
-
-#### Subtraction(Cat<T, K>, Int32)
+| [Tom](CatLibrary.Tom) |Advanced class type of cat.|#### Subtraction(Cat<T, K>, Int32)
 
 Similar with operaotr +, refer to that topic.
 
@@ -431,15 +306,11 @@ Similar with operaotr +, refer to that topic.
 | Type | Name | Description |
 | --- | --- | --- |
 | [Cat](CatLibrary.Cat-2)<T, K> | lsr |  |
-| System.Int32 | rsr |  |
-
-##### Returns
+| System.Int32 | rsr |  |##### Returns
 
 | Type | Description |
 | --- | --- |
-| System.Int32 |  |
-
-### Explicit Interface Implementations
+| System.Int32 |  |### Explicit Interface Implementations
 
 #### IAnimal.Eat()
 
@@ -461,12 +332,7 @@ Implementation of Eat(food)
 
 | Type | Name | Description |
 | --- | --- | --- |
-| System.String | food | 
-Food to eat
-
- |
-
-#### IAnimal.Eat<Tool>(Tool)
+| System.String | food |Food to eat|#### IAnimal.Eat<Tool>(Tool)
 
 EII template method.
 
@@ -479,21 +345,11 @@ EII template method.
 
 | Type | Name | Description |
 | --- | --- | --- |
-| Tool | a | 
-Tool name.
-
- |
-
-##### Type Parameters
+| Tool | a |Tool name.|##### Type Parameters
 
 | Name | Description |
 | --- | --- |
-| Tool | 
-Tool for eat.
-
- |
-
-#### IAnimal.Item\[Int32\]
+| Tool |Tool for eat.|#### IAnimal.Item\[Int32\]
 
 EII index.
 
@@ -505,21 +361,11 @@ EII index.
 
 | Type | Name | Description |
 | --- | --- | --- |
-| System.Int32 | a | 
-Cat's number.
-
- |
-
-##### Returns
+| System.Int32 | a |Cat's number.|##### Returns
 
 | Type | Description |
 | --- | --- |
-| System.String | 
-Cat's name.
-
- |
-
-#### ICat.eat
+| System.String |Cat's name.|#### ICat.eat
 
 EII event.
 
@@ -531,9 +377,7 @@ EII event.
 
 | Type | Description |
 | --- | --- |
-| System.EventHandler |  |
-
-### Implements
+| System.EventHandler |  |### Implements
 
 [ICat](CatLibrary.ICat)
 

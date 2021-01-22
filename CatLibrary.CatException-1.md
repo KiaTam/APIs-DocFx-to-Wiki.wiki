@@ -71,9 +71,7 @@ System.Object.ReferenceEquals(System.Object, System.Object)
 
 | Name | Description |
 | --- | --- |
-| T |  |
-
-### Implements
+| T |  |### Implements
 
 System.Runtime.Serialization.ISerializable
 
