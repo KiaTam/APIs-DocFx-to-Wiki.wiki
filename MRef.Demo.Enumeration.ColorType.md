@@ -27,10 +27,7 @@ Red/Blue/Yellow can become all color you want.
 | --- | --- |
 | Blue |blue like river|
 | Red |this color is red|
-| Yellow |
-yellow comes from desert|
-
-##### See Also
+| Yellow |yellow comes from desert|##### See Also
 
 System.Object
 
