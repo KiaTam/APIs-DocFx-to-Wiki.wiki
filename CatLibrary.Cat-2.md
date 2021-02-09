@@ -186,7 +186,7 @@ It's a method with complex return type.
 
 | Type | Description |
 | --- | --- |
-| Dictionary<System.String, List<System.Int32\>> |It's a relationship map of different kind food.|#### Equals(Object)
+| System.Collections.Generic.Dictionary<System.String, System.Collections.Generic.List<System.Int32\>> |It's a relationship map of different kind food.|#### Equals(Object)
 
 Override the method of `Object.Equals(object obj).`
 
