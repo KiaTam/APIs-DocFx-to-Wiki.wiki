@@ -22,6 +22,4 @@
 * [MRef.Demo.Enumeration](https://github.com/KiaTam/APIs-DocFx-to-Wiki/wiki/MRef.Demo.Enumeration)
   * [ColorType](https://github.com/KiaTam/APIs-DocFx-to-Wiki/wiki/MRef.Demo.Enumeration.ColorType)
 * Development Documentations
-  * [DotnetNew](https://github.com/KiaTam/APIs-DocFx-to-Wiki/wiki/DotnetNew)
-  * [SampleClass1](https://github.com/KiaTam/APIs-DocFx-to-Wiki/wiki/SampleClass1)
   * [md-test](https://github.com/KiaTam/APIs-DocFx-to-Wiki/wiki/md-test)
