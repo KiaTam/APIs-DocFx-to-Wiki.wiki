@@ -7,6 +7,6 @@
 
 ### Create Token
 
-![with github path](https://github.com/KiaTam/APIs-DocFx-to-Wiki/tree/master/Documentation/Development/images/sampleImage.png)
+![with github path](https://github.com/KiaTam/APIs-DocFx-to-Wiki/tree/master/Documentation/Development/images/sampleImage.png?raw=true)
 
 ![DocFx path](DocFx/images/sampleImage.png)
