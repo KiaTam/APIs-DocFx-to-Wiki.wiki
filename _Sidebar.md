@@ -23,3 +23,4 @@
   * [ColorType](https://github.com/KiaTam/APIs-DocFx-to-Wiki/wiki/MRef.Demo.Enumeration.ColorType)
 * Development Documentations
   * [sampleMDFileWithImage](https://github.com/KiaTam/APIs-DocFx-to-Wiki/wiki/sampleMDFileWithImage)
+  * [testMD](https://github.com/KiaTam/APIs-DocFx-to-Wiki/wiki/testMD)
