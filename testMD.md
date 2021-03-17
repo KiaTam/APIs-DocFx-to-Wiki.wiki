@@ -1,4 +1,4 @@
-# Unity Project Generator
+enerator
 
 Unity project generator is a Yeoman generator <https://yeoman.io/>. It creates a template unity project structure for the framework.
 
