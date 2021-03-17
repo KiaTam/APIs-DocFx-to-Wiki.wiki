@@ -1,6 +1,6 @@
 * Development Documentations
-  * [sampleMDFileWithImageundefined](sampleMDFileWithImage)
-  * [testMDundefinedtestMD)
+  * [sampleMDFileWithImage](https://github.com/KiaTam/APIs-DocFx-to-Wiki/wiki/sampleMDFileWithImage)
+  * [testMD](https://github.com/KiaTam/APIs-DocFx-to-Wiki/wiki/testMD)
 * [CatLibrary](https://github.com/KiaTam/APIs-DocFx-to-Wiki/wiki/CatLibrary)
   * [Cat-2](https://github.com/KiaTam/APIs-DocFx-to-Wiki/wiki/CatLibrary.Cat-2)
   * [CatException-1](https://github.com/KiaTam/APIs-DocFx-to-Wiki/wiki/CatLibrary.CatException-1)
