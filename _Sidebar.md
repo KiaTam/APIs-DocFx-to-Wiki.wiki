@@ -1,4 +1,4 @@
-* DevelopmentDocumentations
+* Development Documentations
   * [sampleMDFileWithImage](https://github.com/KiaTam/APIs-DocFx-to-Wiki/wiki/sampleMDFileWithImage)
   * [testMD](https://github.com/KiaTam/APIs-DocFx-to-Wiki/wiki/testMD)
 * [CatLibrary](https://github.com/KiaTam/APIs-DocFx-to-Wiki/wiki/CatLibrary)
