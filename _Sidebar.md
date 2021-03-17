@@ -1,3 +1,6 @@
+* Development Documentations
+  * [sampleMDFileWithImageundefinedsampleMDFileWithImage)
+  * [testMDundefinedtestMD)
 * [CatLibrary](https://github.com/KiaTam/APIs-DocFx-to-Wiki/wiki/CatLibrary)
   * [Cat-2](https://github.com/KiaTam/APIs-DocFx-to-Wiki/wiki/CatLibrary.Cat-2)
   * [CatException-1](https://github.com/KiaTam/APIs-DocFx-to-Wiki/wiki/CatLibrary.CatException-1)
@@ -21,6 +24,3 @@
   * [ExplicitLayoutClass](https://github.com/KiaTam/APIs-DocFx-to-Wiki/wiki/Microsoft.DevDiv.ExplicitLayoutClass)
 * [MRef.Demo.Enumeration](https://github.com/KiaTam/APIs-DocFx-to-Wiki/wiki/MRef.Demo.Enumeration)
   * [ColorType](https://github.com/KiaTam/APIs-DocFx-to-Wiki/wiki/MRef.Demo.Enumeration.ColorType)
-* Development Documentations
-  * [sampleMDFileWithImage](https://github.com/KiaTam/APIs-DocFx-to-Wiki/wiki/sampleMDFileWithImage)
-  * [testMD](https://github.com/KiaTam/APIs-DocFx-to-Wiki/wiki/testMD)
