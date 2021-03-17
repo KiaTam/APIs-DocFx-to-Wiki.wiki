@@ -1,5 +1,5 @@
 * Development Documentations
-  * [sampleMDFileWithImageundefinedsampleMDFileWithImage)
+  * [sampleMDFileWithImageundefined](sampleMDFileWithImage)
   * [testMDundefinedtestMD)
 * [CatLibrary](https://github.com/KiaTam/APIs-DocFx-to-Wiki/wiki/CatLibrary)
   * [Cat-2](https://github.com/KiaTam/APIs-DocFx-to-Wiki/wiki/CatLibrary.Cat-2)
