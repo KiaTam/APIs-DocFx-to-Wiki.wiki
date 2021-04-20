@@ -21,8 +21,8 @@ Class1
 
     public class Class1 : object
 
-*   [Improve this Doc](https://github.com/KiaTam/APIs-DocFx-to-Wiki/new/e736c24114d26eb4348081ef8d35b1dc1bcacae7/apiSpec/new?filename=DotnetNew_Class1.md&value=---%0Auid%3A%20DotnetNew.Class1%0Asummary%3A%20'*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax'%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A)
-*   [View Source](https://github.com/KiaTam/APIs-DocFx-to-Wiki/blob/e736c24114d26eb4348081ef8d35b1dc1bcacae7/src/DotnetNew/Class1.cs/#L5)
+*   [Improve this Doc](https://github.com/KiaTam/APIs-DocFx-to-Wiki/new/e354c301da874443b5a369dbba25345a37bb8def/apiSpec/new?filename=DotnetNew_Class1.md&value=---%0Auid%3A%20DotnetNew.Class1%0Asummary%3A%20'*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax'%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A)
+*   [View Source](https://github.com/KiaTam/APIs-DocFx-to-Wiki/blob/e354c301da874443b5a369dbba25345a37bb8def/src/DotnetNew/Class1.cs/#L5)
 
 ##### In This Article
 

@@ -9,6 +9,8 @@ Namespace SampleDotnetProject
 
 ### Classes
 
+#### [MyConcreteClass](SampleDotnetProject.MyConcreteClass)
+
 #### [Prg](SampleDotnetProject.Prg)
 
 ##### In This Article
