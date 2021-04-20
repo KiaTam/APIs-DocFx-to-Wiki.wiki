@@ -13,29 +13,16 @@ System.Object
 
 Class1
 
-##### Inherited Members
-
-System.Object.Equals(System.Object)
-
-System.Object.Equals(System.Object, System.Object)
-
-System.Object.GetHashCode()
-
-System.Object.GetType()
-
-System.Object.MemberwiseClone()
-
-System.Object.ToString()
-
-System.Object.ReferenceEquals(System.Object, System.Object)
-
 ###### **Namespace**: [DotnetNew](DotnetNew)
 
-###### **Assembly**: cs.temp.dll.dll
+###### **Assembly**: DotnetNew.dll
 
 ##### Syntax
 
-    public class Class1
+    public class Class1 : object
+
+*   [Improve this Doc](https://github.com/KiaTam/APIs-DocFx-to-Wiki/new/9003e856494d41e6810e3a6b8adc5445ac7fee99/apiSpec/new?filename=DotnetNew_Class1.md&value=---%0Auid%3A%20DotnetNew.Class1%0Asummary%3A%20'*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax'%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A)
+*   [View Source](https://github.com/KiaTam/APIs-DocFx-to-Wiki/blob/9003e856494d41e6810e3a6b8adc5445ac7fee99/src/DotnetNew/Class1.cs/#L5)
 
 ##### In This Article
 
