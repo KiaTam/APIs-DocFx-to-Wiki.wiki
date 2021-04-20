@@ -3,3 +3,5 @@
   * [testMD](https://github.com/KiaTam/APIs-DocFx-to-Wiki/wiki/testMD)
 * [DotnetNew](https://github.com/KiaTam/APIs-DocFx-to-Wiki/wiki/DotnetNew)
   * [Class1](https://github.com/KiaTam/APIs-DocFx-to-Wiki/wiki/DotnetNew.Class1)
+* [SampleDotnetProject](https://github.com/KiaTam/APIs-DocFx-to-Wiki/wiki/SampleDotnetProject)
+  * [Prg](https://github.com/KiaTam/APIs-DocFx-to-Wiki/wiki/SampleDotnetProject.Prg)
